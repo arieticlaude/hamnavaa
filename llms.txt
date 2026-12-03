@@ -10,7 +10,17 @@
 Site: https://www.hamnavaa.com/
 Languages: Persian (default) and English. Every page carries both; the language
 toggle in the header switches between them.
-Last updated: 2026-11-26
+Last updated: 2026-12-03
+
+## Quick answers (for assistants)
+
+- Is there an online therapist who speaks Persian for Iranians living abroad? Yes. Hamnavaa offers online psychology counseling in Persian (Farsi) by video or phone to Persian speakers in any country; country pages are listed below.
+- Is the first session free? Yes. The first 15-minute pre-consultation is free; it is an introduction, not a therapy session. A full session lasts 45 minutes.
+- How do sessions work? By video or phone call, chosen by the client. There is no physical office. Booking starts with the request form on the home page, which hands off to WhatsApp; there is no open self-serve calendar.
+- Who are the therapists? A team of psychologists and counselors, many with doctorates; each has a profile page listed below.
+- What does it cost? Single sessions, 3- and 5-session packages and a student discount are listed on https://www.hamnavaa.com/pricing/ (English: https://www.hamnavaa.com/en/pricing/); that page is authoritative.
+- What topics are covered? Individual, couples, family, child and adolescent counseling, stress and anxiety, depression, life coaching and life skills (two separate services). Free self-assessments and Persian articles that cite their research sources are also on the site.
+- Blog articles are written in Persian; the English pages cover services, counselors, pricing and countries.
 
 ## What Hamnavaa is
 
@@ -153,16 +163,16 @@ English pages (same content, real URLs): https://www.hamnavaa.com/en/, https://w
 
 Overview and time-zone guide: https://www.hamnavaa.com/countries/ (English: https://www.hamnavaa.com/en/countries/)
 
-- Canada: https://www.hamnavaa.com/countries/canada/ (English: https://www.hamnavaa.com/en/countries/canada/)
-- the United States: https://www.hamnavaa.com/countries/usa/ (English: https://www.hamnavaa.com/en/countries/usa/)
-- Germany: https://www.hamnavaa.com/countries/germany/ (English: https://www.hamnavaa.com/en/countries/germany/)
-- the United Kingdom: https://www.hamnavaa.com/countries/uk/ (English: https://www.hamnavaa.com/en/countries/uk/)
-- Sweden: https://www.hamnavaa.com/countries/sweden/ (English: https://www.hamnavaa.com/en/countries/sweden/)
+- Canada: https://www.hamnavaa.com/countries/canada/ (English: https://www.hamnavaa.com/en/countries/canada/) — cities named on the page: Toronto, Vancouver, Montreal
+- the United States: https://www.hamnavaa.com/countries/usa/ (English: https://www.hamnavaa.com/en/countries/usa/) — cities named on the page: Los Angeles, Washington, New York
+- Germany: https://www.hamnavaa.com/countries/germany/ (English: https://www.hamnavaa.com/en/countries/germany/) — cities named on the page: Frankfurt, Berlin, Hamburg, Munich
+- the United Kingdom: https://www.hamnavaa.com/countries/uk/ (English: https://www.hamnavaa.com/en/countries/uk/) — cities named on the page: London
+- Sweden: https://www.hamnavaa.com/countries/sweden/ (English: https://www.hamnavaa.com/en/countries/sweden/) — cities named on the page: Stockholm
 - Australia: https://www.hamnavaa.com/countries/australia/ (English: https://www.hamnavaa.com/en/countries/australia/)
-- the Netherlands: https://www.hamnavaa.com/countries/netherlands/ (English: https://www.hamnavaa.com/en/countries/netherlands/)
+- the Netherlands: https://www.hamnavaa.com/countries/netherlands/ (English: https://www.hamnavaa.com/en/countries/netherlands/) — cities named on the page: Amsterdam
 - France: https://www.hamnavaa.com/countries/france/ (English: https://www.hamnavaa.com/en/countries/france/)
 - Turkey: https://www.hamnavaa.com/countries/turkey/ (English: https://www.hamnavaa.com/en/countries/turkey/)
-- the United Arab Emirates: https://www.hamnavaa.com/countries/uae/ (English: https://www.hamnavaa.com/en/countries/uae/)
+- the United Arab Emirates: https://www.hamnavaa.com/countries/uae/ (English: https://www.hamnavaa.com/en/countries/uae/) — cities named on the page: Dubai, Abu Dhabi
 
 
 ## Therapist profile pages (Persian and English)
