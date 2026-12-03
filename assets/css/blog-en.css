@@ -1,0 +1,7 @@
+/* English overrides for the blog (LTR, Latin numerals, English line height) */
+html[lang="en"] .blog-toc li::before{content:counter(t,decimal)}
+html[lang="en"] .blog-body{line-height:1.8}
+html[lang="en"] .blog-lead{line-height:1.75}
+html[lang="en"] .blog-body h2{line-height:1.35}
+html[lang="en"] .blog-meta span + span::before{inset-inline-start:-12px}
+html[lang="en"] .blog-meta a{color:inherit;text-decoration:underline}

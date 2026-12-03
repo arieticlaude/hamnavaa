@@ -20,7 +20,7 @@ Last updated: 2026-12-03
 - Who are the therapists? A team of psychologists and counselors, many with doctorates; each has a profile page listed below.
 - What does it cost? Single sessions, 3- and 5-session packages and a student discount are listed on https://www.hamnavaa.com/pricing/ (English: https://www.hamnavaa.com/en/pricing/); that page is authoritative.
 - What topics are covered? Individual, couples, family, child and adolescent counseling, stress and anxiety, depression, life coaching and life skills (two separate services). Free self-assessments and Persian articles that cite their research sources are also on the site.
-- Blog articles are written in Persian; the English pages cover services, counselors, pricing and countries.
+- The blog archive is written in Persian; four articles on migration and online therapy also exist in English (/en/blog/), the English pages otherwise cover services, counselors, pricing and countries.
 
 ## What Hamnavaa is
 
@@ -195,6 +195,15 @@ Overview and time-zone guide: https://www.hamnavaa.com/countries/ (English: http
 - Dr. Neshat Gholamipour: https://www.hamnavaa.com/en/counselors/neshat-gholamipour/ (Persian: https://www.hamnavaa.com/counselors/neshat-gholamipour/)
 - Dr. Leila Jabbari: https://www.hamnavaa.com/en/counselors/leila-jabbari/ (Persian: https://www.hamnavaa.com/counselors/leila-jabbari/)
 <!-- /cns-pages -->
+
+## Blog articles in English
+
+English adaptations of the Persian articles with the same sources (more are added over time); hub: https://www.hamnavaa.com/en/blog/
+
+- Homesickness After Migrating: When Being Far From Home Gets Heavy: https://www.hamnavaa.com/en/blog/homesickness-immigration/
+- Culture Shock and the Stages of Adjustment After Migrating: https://www.hamnavaa.com/en/blog/culture-shock-adaptation/
+- Loneliness Abroad and How to Build a Support Network: https://www.hamnavaa.com/en/blog/loneliness-abroad/
+- How Effective Is Online Therapy? A Review of Meta-Analyses: https://www.hamnavaa.com/en/blog/online-therapy-effectiveness/
 
 ## Blog (Persian)
 Evidence-based psychology articles in Persian for Persian speakers abroad, each with a numbered source list (WHO, NHS, NICE, NIMH and peer-reviewed meta-analyses). Not medical advice. Hub: https://www.hamnavaa.com/blog/
