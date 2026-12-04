@@ -1100,6 +1100,9 @@
     <lastmod>2026-11-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/ai-companions-loneliness/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/ai-companions-loneliness/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/ai-companions-loneliness/"/>
   </url>
 
   <url>
@@ -1207,6 +1210,9 @@
     <lastmod>2026-11-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/enneagram-evidence/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/enneagram-evidence/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/enneagram-evidence/"/>
   </url>
 
   <url>
@@ -1214,6 +1220,9 @@
     <lastmod>2026-11-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/big-five-personality-mental-health/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/big-five-personality-mental-health/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/big-five-personality-mental-health/"/>
   </url>
 
   <url>
@@ -1715,6 +1724,36 @@
     <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/situationship-ambiguity/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/situationship-ambiguity/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/situationship-ambiguity/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/en/blog/ai-companions-loneliness/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/ai-companions-loneliness/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/ai-companions-loneliness/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/ai-companions-loneliness/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/en/blog/big-five-personality-mental-health/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/big-five-personality-mental-health/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/big-five-personality-mental-health/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/big-five-personality-mental-health/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/en/blog/enneagram-evidence/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/enneagram-evidence/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/enneagram-evidence/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/enneagram-evidence/"/>
   </url>
 
 </urlset>
