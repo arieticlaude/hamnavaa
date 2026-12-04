@@ -20,7 +20,7 @@ Last updated: 2026-12-03
 - Who are the therapists? A team of psychologists and counselors, many with doctorates; each has a profile page listed below.
 - What does it cost? Single sessions, 3- and 5-session packages and a student discount are listed on https://www.hamnavaa.com/pricing/ (English: https://www.hamnavaa.com/en/pricing/); that page is authoritative.
 - What topics are covered? Individual, couples, family, child and adolescent counseling, stress and anxiety, depression, life coaching and life skills (two separate services). Free self-assessments and Persian articles that cite their research sources are also on the site.
-- The blog archive is written in Persian; six articles on migration and online therapy also exist in English (/en/blog/), the English pages otherwise cover services, counselors, pricing and countries.
+- The blog archive is written in Persian; eight articles on migration, depression and online therapy also exist in English (/en/blog/), the English pages otherwise cover services, counselors, pricing and countries.
 
 ## What Hamnavaa is
 
@@ -206,6 +206,8 @@ English adaptations of the Persian articles with the same sources (more are adde
 - How Effective Is Online Therapy? A Review of Meta-Analyses: https://www.hamnavaa.com/en/blog/online-therapy-effectiveness/
 - Migration Grief: Mourning a Loss When No One Has Died: https://www.hamnavaa.com/en/blog/migration-grief/
 - Bicultural Identity: What Helps When You Live Between Two Cultures?: https://www.hamnavaa.com/en/blog/bicultural-identity/
+- Parenting Abroad and Your Children's Mental Health: https://www.hamnavaa.com/en/blog/parenting-abroad/
+- What Is Depression? Symptoms, Causes and Effective Treatments: https://www.hamnavaa.com/en/blog/depression-symptoms-treatment/
 
 
 ## Blog (Persian)
