@@ -5758,3 +5758,39 @@
   })();
 
 })();
+
+/* English-language suggestion: a Persian page that has a real English twin (hreflang="en") offers it, once, to visitors whose
+   browser is set to English and not to Persian. No cookie; the dismissal is remembered in localStorage only. Never on file://. */
+(function () {
+  'use strict';
+  try {
+    var root = document.documentElement;
+    if (root.getAttribute('data-static-lang') !== 'fa' || location.protocol === 'file:') return;
+    var alt = document.querySelector('link[rel="alternate"][hreflang="en"]');
+    if (!alt || !alt.href || alt.href === location.href) return;
+    var langs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || ''];
+    if (!/^en/i.test(langs[0] || '')) return;
+    for (var i = 1; i < langs.length; i++) { if (/^fa/i.test(langs[i] || '')) return; }
+    try { if (localStorage.getItem('hn_en_bar')) return; } catch (e) { /* ok */ }
+    var bar = document.createElement('div');
+    bar.id = 'hn-enbar';
+    bar.setAttribute('role', 'region');
+    bar.setAttribute('aria-label', 'Language');
+    bar.style.cssText = 'position:fixed;left:14px;bottom:14px;z-index:2147483000;max-width:calc(100vw - 28px);display:flex;align-items:center;gap:12px;direction:ltr;text-align:left;'
+      + 'padding:10px 12px 10px 16px;border-radius:14px;background:#163932;color:#FDFBF5;font:600 14px/1.4 Roboto,Arial,sans-serif;box-shadow:0 10px 30px rgba(10,30,26,.35)';
+    var txt = document.createElement('span');
+    txt.textContent = 'This page is also available in English.';
+    var go = document.createElement('a');
+    go.href = alt.href; go.textContent = 'Read in English'; go.hreflang = 'en'; go.lang = 'en';
+    go.style.cssText = 'background:#E8C486;color:#163932;text-decoration:none;font-weight:700;padding:7px 14px;border-radius:999px;white-space:nowrap';
+    var x = document.createElement('button');
+    x.type = 'button'; x.setAttribute('aria-label', 'Dismiss'); x.textContent = '\u00d7';
+    x.style.cssText = 'background:none;border:0;color:#FDFBF5;font-size:22px;line-height:1;cursor:pointer;padding:0 4px';
+    function hide() { try { localStorage.setItem('hn_en_bar', '1'); } catch (e) { /* ok */ } if (bar.parentNode) bar.parentNode.removeChild(bar); }
+    x.addEventListener('click', hide);
+    go.addEventListener('click', function () { try { localStorage.setItem('hn_en_bar', '1'); } catch (e) { /* ok */ } });
+    bar.appendChild(txt); bar.appendChild(go); bar.appendChild(x);
+    var show = function () { document.body.appendChild(bar); };
+    if (document.readyState === 'complete') setTimeout(show, 1500); else window.addEventListener('load', function () { setTimeout(show, 1500); });
+  } catch (e) { /* the suggestion must never break the site */ }
+})();
