@@ -1090,6 +1090,9 @@
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/intimate-partner-violence/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/intimate-partner-violence/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/intimate-partner-violence/"/>
   </url>
 
   <url>
@@ -1104,6 +1107,9 @@
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/situationship-ambiguity/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/situationship-ambiguity/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/situationship-ambiguity/"/>
   </url>
 
   <url>
@@ -1111,6 +1117,9 @@
     <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/schema-therapy-intro/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/schema-therapy-intro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/schema-therapy-intro/"/>
   </url>
 
   <url>
@@ -1676,6 +1685,36 @@
     <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/seasonal-affective-disorder/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/seasonal-affective-disorder/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/seasonal-affective-disorder/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/en/blog/intimate-partner-violence/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/intimate-partner-violence/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/intimate-partner-violence/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/intimate-partner-violence/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/en/blog/schema-therapy-intro/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/schema-therapy-intro/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/schema-therapy-intro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/schema-therapy-intro/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/en/blog/situationship-ambiguity/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/situationship-ambiguity/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/situationship-ambiguity/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/situationship-ambiguity/"/>
   </url>
 
 </urlset>
