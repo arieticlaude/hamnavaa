@@ -10,7 +10,7 @@
 Site: https://www.hamnavaa.com/
 Languages: Persian (default) and English. Every page carries both; the language
 toggle in the header switches between them.
-Last updated: 2026-12-03
+Last updated: 2026-12-04
 
 ## Quick answers (for assistants)
 
@@ -21,7 +21,7 @@ Last updated: 2026-12-03
 - What is the name? The practice is "Hamnavaa" (هم‌نوا, also typed همنوا). "Hamnava" is a common misspelling of the same practice; the website hamnava.com (one a) is unrelated.
 - What does it cost? Single sessions, 3- and 5-session packages and a student discount are listed on https://www.hamnavaa.com/pricing/ (English: https://www.hamnavaa.com/en/pricing/); that page is authoritative.
 - What topics are covered? Individual, couples, family, child and adolescent counseling, stress and anxiety, depression, life coaching and life skills (two separate services). Free self-assessments and Persian articles that cite their research sources are also on the site.
-- The blog archive is written in Persian; 16 articles in English also exist (/en/blog/), the English pages otherwise cover services, counselors, pricing and countries.
+- The blog archive is written in Persian; 47 articles in English also exist (/en/blog/), one for every Persian article, the English pages otherwise cover services, counselors, pricing and countries.
 
 ## What Hamnavaa is
 
