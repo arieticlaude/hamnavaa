@@ -880,6 +880,9 @@
     <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/sadness-vs-depression/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/sadness-vs-depression/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/sadness-vs-depression/"/>
   </url>
 
   <url>
@@ -1113,6 +1116,9 @@
     <lastmod>2026-11-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/mbti-16-personalities/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/mbti-16-personalities/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/mbti-16-personalities/"/>
   </url>
 
   <url>
@@ -1299,6 +1305,26 @@
     <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/grief-and-loss/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/grief-and-loss/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/grief-and-loss/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/en/blog/mbti-16-personalities/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/mbti-16-personalities/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/mbti-16-personalities/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/mbti-16-personalities/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/en/blog/sadness-vs-depression/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/sadness-vs-depression/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/sadness-vs-depression/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/sadness-vs-depression/"/>
   </url>
 
 </urlset>
