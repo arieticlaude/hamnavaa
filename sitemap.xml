@@ -847,6 +847,9 @@
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/bicultural-identity/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/bicultural-identity/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/bicultural-identity/"/>
   </url>
 
   <url>
@@ -854,6 +857,9 @@
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/migration-grief/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/migration-grief/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/migration-grief/"/>
   </url>
 
   <url>
@@ -1195,6 +1201,26 @@
     <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/online-therapy-effectiveness/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/online-therapy-effectiveness/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/online-therapy-effectiveness/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/en/blog/migration-grief/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/migration-grief/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/migration-grief/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/migration-grief/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/en/blog/bicultural-identity/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/bicultural-identity/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/bicultural-identity/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/bicultural-identity/"/>
   </url>
 
 </urlset>
