@@ -1002,6 +1002,9 @@
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/adhd-in-adults/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/adhd-in-adults/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/adhd-in-adults/"/>
   </url>
 
   <url>
@@ -1029,6 +1032,9 @@
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/exercise-and-mental-health/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/exercise-and-mental-health/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/exercise-and-mental-health/"/>
   </url>
 
   <url>
@@ -1056,6 +1062,9 @@
     <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/healthy-boundaries/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/healthy-boundaries/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/healthy-boundaries/"/>
   </url>
 
   <url>
@@ -1164,6 +1173,9 @@
     <lastmod>2026-11-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/self-diagnosis-social-media/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/self-diagnosis-social-media/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/self-diagnosis-social-media/"/>
   </url>
 
   <url>
@@ -1442,6 +1454,46 @@
     <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/stress-management/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/stress-management/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/stress-management/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/en/blog/adhd-in-adults/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/adhd-in-adults/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/adhd-in-adults/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/adhd-in-adults/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/en/blog/exercise-and-mental-health/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/exercise-and-mental-health/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/exercise-and-mental-health/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/exercise-and-mental-health/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/en/blog/healthy-boundaries/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/healthy-boundaries/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/healthy-boundaries/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/healthy-boundaries/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/en/blog/self-diagnosis-social-media/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/self-diagnosis-social-media/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/self-diagnosis-social-media/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/self-diagnosis-social-media/"/>
   </url>
 
 </urlset>
