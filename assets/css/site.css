@@ -2764,3 +2764,28 @@
   .nav__login-t{font-size:.82rem}
   .lang-toggle__btn{padding:6px 10px}
 }
+
+/* ===== Login pill v3 (2026-12-05): cream pill, gold hairline, small logo badge + "Login", content centred ===== */
+.nav__login-btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;height:42px;min-width:112px;padding:0 20px 0 8px;border-radius:999px;white-space:nowrap;
+  color:#163932;border:1px solid rgba(183,138,70,.6);
+  background:linear-gradient(180deg,#FFFDF7,#F6EBD0);
+  box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 8px 18px -12px rgba(22,57,50,.55);
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease,color .18s ease,border-color .18s ease}
+.nav__login-btn .nav__login-ic{width:28px;height:28px;border-radius:50%;flex:none;display:block;
+  background:#2F6358 url("../img/logo.png") center/122% no-repeat;
+  box-shadow:0 0 0 2px #FFFDF7,0 0 0 3px rgba(183,138,70,.75)}
+.nav__login-btn .nav__login-ic svg{display:none}
+.nav__login-btn .nav__login-t{font-weight:800;font-size:.92rem;letter-spacing:.01em;color:inherit;line-height:1}
+.nav__login-btn .nav__login-t .lbl-long{display:none !important}
+.nav__login-btn .nav__login-t .lbl-short{display:inline !important}
+.nav__login-btn:hover{transform:translateY(-1px);color:#FDFBF5;border-color:#25504A;
+  background:linear-gradient(180deg,#437A6D,#2F6358);box-shadow:0 12px 22px -12px rgba(22,57,50,.65)}
+.nav__login-btn:active{transform:translateY(1px);box-shadow:0 2px 6px -3px rgba(22,57,50,.5)}
+.nav__login-btn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.nav__login-m .nav__login-ic{background:#2F6358 url("../img/logo.png") center/122% no-repeat;box-shadow:0 0 0 2px #FDF6E3}
+.nav__login-m .nav__login-ic svg{display:none}
+@media (max-width:560px){
+  .nav__login-btn{height:36px;min-width:92px;padding:0 15px 0 6px;gap:7px}
+  .nav__login-btn .nav__login-ic{width:24px;height:24px}
+  .nav__login-btn .nav__login-t{font-size:.84rem}
+}
