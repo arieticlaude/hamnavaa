@@ -794,488 +794,6 @@
   </url>
   <!-- counselors:end -->
 
-  <!-- blog:start -->
-  <url>
-    <loc>https://www.hamnavaa.com/blog/</loc>
-    <lastmod>2026-11-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/homesickness-immigration/</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/homesickness-immigration/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/homesickness-immigration/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/homesickness-immigration/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/culture-shock-adaptation/</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/culture-shock-adaptation/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/culture-shock-adaptation/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/culture-shock-adaptation/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/loneliness-abroad/</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/loneliness-abroad/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/loneliness-abroad/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/loneliness-abroad/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/parenting-abroad/</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/parenting-abroad/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/parenting-abroad/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/parenting-abroad/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/bicultural-identity/</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/bicultural-identity/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/bicultural-identity/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/bicultural-identity/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/migration-grief/</loc>
-    <lastmod>2026-11-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/migration-grief/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/migration-grief/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/migration-grief/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/depression-symptoms-treatment/</loc>
-    <lastmod>2026-11-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/depression-symptoms-treatment/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/depression-symptoms-treatment/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/depression-symptoms-treatment/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/sadness-vs-depression/</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/sadness-vs-depression/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/sadness-vs-depression/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/sadness-vs-depression/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/grief-and-loss/</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/grief-and-loss/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/grief-and-loss/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/grief-and-loss/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/seasonal-affective-disorder/</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/seasonal-affective-disorder/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/seasonal-affective-disorder/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/seasonal-affective-disorder/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/postnatal-depression/</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/postnatal-depression/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/postnatal-depression/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/postnatal-depression/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/bipolar-disorder/</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/bipolar-disorder/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/bipolar-disorder/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/bipolar-disorder/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/eating-disorders/</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/eating-disorders/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/eating-disorders/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/eating-disorders/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/anxiety-disorders/</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/anxiety-disorders/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/anxiety-disorders/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/anxiety-disorders/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/panic-attack/</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/panic-attack/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/panic-attack/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/panic-attack/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/stress-management/</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/stress-management/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/stress-management/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/stress-management/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/ocd-basics/</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/ocd-basics/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/ocd-basics/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/ocd-basics/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/social-anxiety/</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/social-anxiety/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/social-anxiety/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/social-anxiety/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/ptsd-trauma/</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/ptsd-trauma/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/ptsd-trauma/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/ptsd-trauma/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/health-anxiety/</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/health-anxiety/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/health-anxiety/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/health-anxiety/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/phobias/</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/phobias/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/phobias/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/phobias/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/adhd-in-adults/</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/adhd-in-adults/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/adhd-in-adults/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/adhd-in-adults/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/insomnia-sleep-habits/</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/insomnia-sleep-habits/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/insomnia-sleep-habits/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/insomnia-sleep-habits/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/burnout-at-work/</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/burnout-at-work/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/burnout-at-work/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/burnout-at-work/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/exercise-and-mental-health/</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/exercise-and-mental-health/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/exercise-and-mental-health/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/exercise-and-mental-health/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/attachment-styles/</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/attachment-styles/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/attachment-styles/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/attachment-styles/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/healthy-communication/</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/healthy-communication/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/healthy-communication/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/healthy-communication/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/healthy-boundaries/</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/healthy-boundaries/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/healthy-boundaries/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/healthy-boundaries/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/intimate-partner-violence/</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/intimate-partner-violence/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/intimate-partner-violence/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/intimate-partner-violence/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/ai-companions-loneliness/</loc>
-    <lastmod>2026-11-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/ai-companions-loneliness/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/ai-companions-loneliness/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/ai-companions-loneliness/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/situationship-ambiguity/</loc>
-    <lastmod>2026-11-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/situationship-ambiguity/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/situationship-ambiguity/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/situationship-ambiguity/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/schema-therapy-intro/</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/schema-therapy-intro/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/schema-therapy-intro/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/schema-therapy-intro/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/self-esteem/</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/self-esteem/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/self-esteem/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/self-esteem/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/emotion-regulation/</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/emotion-regulation/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/emotion-regulation/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/emotion-regulation/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/mindfulness-basics/</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/mindfulness-basics/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/mindfulness-basics/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/mindfulness-basics/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/anger-management/</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/anger-management/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/anger-management/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/anger-management/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/perfectionism/</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/perfectionism/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/perfectionism/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/perfectionism/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/self-compassion/</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/self-compassion/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/self-compassion/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/self-compassion/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/impostor-syndrome/</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/impostor-syndrome/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/impostor-syndrome/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/impostor-syndrome/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/mbti-16-personalities/</loc>
-    <lastmod>2026-11-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/mbti-16-personalities/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/mbti-16-personalities/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/mbti-16-personalities/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/enneagram-evidence/</loc>
-    <lastmod>2026-11-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/enneagram-evidence/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/enneagram-evidence/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/enneagram-evidence/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/big-five-personality-mental-health/</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/big-five-personality-mental-health/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/big-five-personality-mental-health/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/big-five-personality-mental-health/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/self-diagnosis-social-media/</loc>
-    <lastmod>2026-11-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/self-diagnosis-social-media/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/self-diagnosis-social-media/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/self-diagnosis-social-media/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/online-therapy-effectiveness/</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/online-therapy-effectiveness/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/online-therapy-effectiveness/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/online-therapy-effectiveness/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/cbt-explained/</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/cbt-explained/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/cbt-explained/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/cbt-explained/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/choosing-a-therapist/</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/choosing-a-therapist/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/choosing-a-therapist/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/choosing-a-therapist/"/>
-  </url>
-
-  <url>
-    <loc>https://www.hamnavaa.com/blog/antidepressants-explained/</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/antidepressants-explained/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/antidepressants-explained/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/antidepressants-explained/"/>
-  </url>
-  <!-- blog:end -->
-
   <url>
     <loc>https://www.hamnavaa.com/en/blog/</loc>
     <lastmod>2026-12-03</lastmod>
@@ -1755,5 +1273,587 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/enneagram-evidence/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/enneagram-evidence/"/>
   </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/en/blog/act-explained/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/act-explained/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/act-explained/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/act-explained/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/en/blog/dbt-explained/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/dbt-explained/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/dbt-explained/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/dbt-explained/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/en/blog/discrimination-mental-health/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/discrimination-mental-health/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/discrimination-mental-health/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/discrimination-mental-health/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/en/blog/procrastination-emotions/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/procrastination-emotions/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/procrastination-emotions/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/procrastination-emotions/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/en/blog/social-media-mental-health/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/social-media-mental-health/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/social-media-mental-health/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/social-media-mental-health/"/>
+  </url>
+
+  <!-- blog:start -->
+  <url>
+    <loc>https://www.hamnavaa.com/blog/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/homesickness-immigration/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/homesickness-immigration/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/homesickness-immigration/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/homesickness-immigration/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/culture-shock-adaptation/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/culture-shock-adaptation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/culture-shock-adaptation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/culture-shock-adaptation/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/loneliness-abroad/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/loneliness-abroad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/loneliness-abroad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/loneliness-abroad/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/parenting-abroad/</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/parenting-abroad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/parenting-abroad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/parenting-abroad/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/bicultural-identity/</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/bicultural-identity/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/bicultural-identity/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/bicultural-identity/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/migration-grief/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/migration-grief/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/migration-grief/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/migration-grief/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/discrimination-mental-health/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/discrimination-mental-health/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/discrimination-mental-health/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/discrimination-mental-health/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/depression-symptoms-treatment/</loc>
+    <lastmod>2026-11-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/depression-symptoms-treatment/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/depression-symptoms-treatment/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/depression-symptoms-treatment/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/sadness-vs-depression/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/sadness-vs-depression/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/sadness-vs-depression/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/sadness-vs-depression/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/grief-and-loss/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/grief-and-loss/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/grief-and-loss/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/grief-and-loss/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/seasonal-affective-disorder/</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/seasonal-affective-disorder/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/seasonal-affective-disorder/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/seasonal-affective-disorder/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/postnatal-depression/</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/postnatal-depression/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/postnatal-depression/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/postnatal-depression/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/bipolar-disorder/</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/bipolar-disorder/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/bipolar-disorder/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/bipolar-disorder/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/eating-disorders/</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/eating-disorders/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/eating-disorders/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/eating-disorders/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/anxiety-disorders/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/anxiety-disorders/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/anxiety-disorders/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/anxiety-disorders/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/panic-attack/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/panic-attack/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/panic-attack/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/panic-attack/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/stress-management/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/stress-management/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/stress-management/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/stress-management/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/ocd-basics/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/ocd-basics/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/ocd-basics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/ocd-basics/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/social-anxiety/</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/social-anxiety/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/social-anxiety/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/social-anxiety/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/ptsd-trauma/</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/ptsd-trauma/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/ptsd-trauma/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/ptsd-trauma/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/health-anxiety/</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/health-anxiety/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/health-anxiety/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/health-anxiety/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/phobias/</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/phobias/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/phobias/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/phobias/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/adhd-in-adults/</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/adhd-in-adults/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/adhd-in-adults/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/adhd-in-adults/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/insomnia-sleep-habits/</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/insomnia-sleep-habits/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/insomnia-sleep-habits/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/insomnia-sleep-habits/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/burnout-at-work/</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/burnout-at-work/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/burnout-at-work/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/burnout-at-work/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/exercise-and-mental-health/</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/exercise-and-mental-health/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/exercise-and-mental-health/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/exercise-and-mental-health/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/procrastination-emotions/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/procrastination-emotions/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/procrastination-emotions/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/procrastination-emotions/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/attachment-styles/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/attachment-styles/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/attachment-styles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/attachment-styles/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/healthy-communication/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/healthy-communication/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/healthy-communication/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/healthy-communication/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/healthy-boundaries/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/healthy-boundaries/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/healthy-boundaries/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/healthy-boundaries/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/intimate-partner-violence/</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/intimate-partner-violence/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/intimate-partner-violence/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/intimate-partner-violence/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/ai-companions-loneliness/</loc>
+    <lastmod>2026-11-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/ai-companions-loneliness/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/ai-companions-loneliness/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/ai-companions-loneliness/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/situationship-ambiguity/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/situationship-ambiguity/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/situationship-ambiguity/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/situationship-ambiguity/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/schema-therapy-intro/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/schema-therapy-intro/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/schema-therapy-intro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/schema-therapy-intro/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/self-esteem/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/self-esteem/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/self-esteem/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/self-esteem/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/emotion-regulation/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/emotion-regulation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/emotion-regulation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/emotion-regulation/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/mindfulness-basics/</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/mindfulness-basics/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/mindfulness-basics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/mindfulness-basics/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/anger-management/</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/anger-management/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/anger-management/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/anger-management/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/perfectionism/</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/perfectionism/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/perfectionism/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/perfectionism/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/self-compassion/</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/self-compassion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/self-compassion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/self-compassion/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/impostor-syndrome/</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/impostor-syndrome/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/impostor-syndrome/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/impostor-syndrome/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/mbti-16-personalities/</loc>
+    <lastmod>2026-11-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/mbti-16-personalities/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/mbti-16-personalities/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/mbti-16-personalities/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/enneagram-evidence/</loc>
+    <lastmod>2026-11-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/enneagram-evidence/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/enneagram-evidence/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/enneagram-evidence/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/big-five-personality-mental-health/</loc>
+    <lastmod>2026-11-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/big-five-personality-mental-health/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/big-five-personality-mental-health/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/big-five-personality-mental-health/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/self-diagnosis-social-media/</loc>
+    <lastmod>2026-11-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/self-diagnosis-social-media/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/self-diagnosis-social-media/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/self-diagnosis-social-media/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/social-media-mental-health/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/social-media-mental-health/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/social-media-mental-health/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/social-media-mental-health/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/online-therapy-effectiveness/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/online-therapy-effectiveness/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/online-therapy-effectiveness/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/online-therapy-effectiveness/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/cbt-explained/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/cbt-explained/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/cbt-explained/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/cbt-explained/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/choosing-a-therapist/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/choosing-a-therapist/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/choosing-a-therapist/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/choosing-a-therapist/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/antidepressants-explained/</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/antidepressants-explained/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/antidepressants-explained/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/antidepressants-explained/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/act-explained/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/act-explained/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/act-explained/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/act-explained/"/>
+  </url>
+
+  <url>
+    <loc>https://www.hamnavaa.com/blog/dbt-explained/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/dbt-explained/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/dbt-explained/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/dbt-explained/"/>
+  </url>
+  <!-- blog:end -->
 
 </urlset>

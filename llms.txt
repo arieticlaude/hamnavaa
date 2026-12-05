@@ -249,6 +249,11 @@ English adaptations of the Persian articles with the same sources (more are adde
 - AI Companions and Loneliness: What Do We Know and What Do We Not?: https://www.hamnavaa.com/en/blog/ai-companions-loneliness/
 - The Big Five Personality Traits and Mental Health: How Are They Related?: https://www.hamnavaa.com/en/blog/big-five-personality-mental-health/
 - The Enneagram: What Does Research Say About Its Validity?: https://www.hamnavaa.com/en/blog/enneagram-evidence/
+- Acceptance and Commitment Therapy (ACT): What Is It and What Does Research Say?: https://www.hamnavaa.com/en/blog/act-explained/
+- Dialectical Behavior Therapy (DBT): What Is It and Who Is It For?: https://www.hamnavaa.com/en/blog/dbt-explained/
+- Discrimination and Mental Health: When You Are Treated as an Outsider: https://www.hamnavaa.com/en/blog/discrimination-mental-health/
+- Procrastination: Is It Laziness or Is It Tied to Emotions?: https://www.hamnavaa.com/en/blog/procrastination-emotions/
+- Social Media and Mental Health: What Does the Research Actually Say?: https://www.hamnavaa.com/en/blog/social-media-mental-health/
 
 ## Blog (Persian)
 Evidence-based psychology articles in Persian for Persian speakers abroad, each with a numbered source list (WHO, NHS, NICE, NIMH and peer-reviewed meta-analyses). Not medical advice. Hub: https://www.hamnavaa.com/blog/
@@ -270,6 +275,7 @@ Migration and life abroad:
 - فرزندپروری در مهاجرت و سلامت روان فرزندان: https://www.hamnavaa.com/blog/parenting-abroad/
 - هویت دوفرهنگی: چه چیزی در مهاجرت کمک می‌کند؟: https://www.hamnavaa.com/blog/bicultural-identity/
 - سوگ مهاجرت: وقتی چیزی را از دست داده‌ای که کسی نمرده است: https://www.hamnavaa.com/blog/migration-grief/
+- تبعیض و سلامت روان: وقتی «غریبه» حساب می‌شوید: https://www.hamnavaa.com/blog/discrimination-mental-health/
 
 Anxiety, stress, OCD and trauma:
 - اضطراب فراگیر: نشانه‌ها، علت‌ها و درمان‌های مؤثر: https://www.hamnavaa.com/blog/anxiety-disorders/
@@ -286,6 +292,7 @@ Focus, sleep and burnout:
 - بی‌خوابی: علت‌ها، عادت‌های خواب و درمان CBT-I: https://www.hamnavaa.com/blog/insomnia-sleep-habits/
 - فرسودگی شغلی چیست و چطور از آن بیرون بیاییم؟: https://www.hamnavaa.com/blog/burnout-at-work/
 - ورزش و سلامت روان: چقدر و چه نوع ورزشی به خلق کمک می‌کند؟: https://www.hamnavaa.com/blog/exercise-and-mental-health/
+- اهمال‌کاری: تنبلی است یا رابطه‌ای با هیجان‌ها دارد؟: https://www.hamnavaa.com/blog/procrastination-emotions/
 
 Relationships, attachment and family:
 - سبک‌های دلبستگی: چرا در رابطه‌ها این‌طور رفتار می‌کنیم؟: https://www.hamnavaa.com/blog/attachment-styles/
@@ -308,11 +315,14 @@ Self-knowledge and personal growth:
 - انیاگرام: پژوهش‌ها دربارهٔ اعتبار آن چه می‌گویند؟: https://www.hamnavaa.com/blog/enneagram-evidence/
 - پنج عامل بزرگ شخصیت و سلامت روان: چه رابطه‌ای دارند؟: https://www.hamnavaa.com/blog/big-five-personality-mental-health/
 - خودتشخیصی از روی ریلز و چت‌بات: پژوهش‌ها چه می‌گویند؟: https://www.hamnavaa.com/blog/self-diagnosis-social-media/
+- شبکه‌های اجتماعی و سلامت روان: پژوهش‌ها دقیقاً چه می‌گویند؟: https://www.hamnavaa.com/blog/social-media-mental-health/
 
 Counseling and psychotherapy:
 - مشاورهٔ آنلاین چقدر مؤثر است؟ مرور متاآنالیزها: https://www.hamnavaa.com/blog/online-therapy-effectiveness/
 - درمان شناختی-رفتاری (CBT) چیست و چه کاری می‌کند؟: https://www.hamnavaa.com/blog/cbt-explained/
 - چطور درمانگر مناسب پیدا کنیم و جلسهٔ اول چطور است؟: https://www.hamnavaa.com/blog/choosing-a-therapist/
 - داروهای ضدافسردگی: کاربرد، زمان اثر و قطع تدریجی: https://www.hamnavaa.com/blog/antidepressants-explained/
+- درمان پذیرش و تعهد (ACT) چیست و پژوهش‌ها چه می‌گویند؟: https://www.hamnavaa.com/blog/act-explained/
+- درمان دیالکتیکی رفتاری (DBT) چیست و برای چه کسانی است؟: https://www.hamnavaa.com/blog/dbt-explained/
 
 <!-- /blog -->
