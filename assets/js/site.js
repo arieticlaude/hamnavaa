@@ -3332,7 +3332,7 @@
             strengths:['تحلیل عمیق و تفکر مستقل','آرامش در بحران','تخصص در حوزه‌های موردعلاقه','خودکفایی'],
             growth:['فاصله گرفتن عاطفی از نزدیکان','جایگزین کردن تجربه کردن با فکر کردن','ته کشیدن انرژی در تعامل‌های طولانی'],
             advice:'تمرین شما ورود به موقعیت است پیش از آنکه کاملاً آماده باشید — چون بخشی از آنچه لازم دارید فقط در خودِ تجربه به دست می‌آید.' },
-          { key:'۶', label:'وفادار', tag:'تیپ ۶', color:'var(--teal-deep)', center:'head',
+          { key:'۶', label:'وفادار', tag:'تیپ ۶', color:'#2F8F83', center:'head',
             indices:[25,26,27,28,29],
             desc:'انگیزه اصلی شما امنیت و داشتن تکیه‌گاه است. ذهنتان به‌طور خودکار خطرها را می‌بیند و همین شما را در پیش‌بینی مشکلات و در بحران فوق‌العاده می‌کند. در مقابل، شک و تردید — به خودتان و به دیگران — می‌تواند فرساینده شود.',
             strengths:['وفاداری و تعهد کم‌نظیر','پیش‌بینی خطر و آماده‌سازی','مسئولیت‌پذیری در بحران','شجاعت در دفاع از جمع'],
@@ -4004,6 +4004,7 @@
           <span class="test-intro__icon">${artHtml(test, 'test-intro__art')}</span>
           <h3>${test.name} <span class="test-card__abbr">(${test.subtitle})</span></h3>
           <p>${test.about || test.short}</p>
+          <div class="test-intro__chips"><span>${test.questions.length.toLocaleString('fa-IR')} سؤال</span><span>${test.duration}</span><span>کاملاً خصوصی</span></div>
           <div class="test-intro__note">این تست ${test.questions.length} سؤال دارد و ${test.duration} زمان می‌برد. پاسخ‌های شما کاملاً خصوصی می‌مانند؛ فقط با انتخاب خودتان و در انتها می‌توانید نتیجه را برای ما در واتساپ ارسال کنید.</div>
           <button type="button" class="btn btn--primary" id="testStartBtn">شروع تست<svg class="btn__arrow" width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M19 12H5M11 6l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
         </div>`;
@@ -4013,11 +4014,11 @@
       const pct = Math.round((i / test.questions.length) * 100);
       const picked = answers[i];
       return `
-        <div class="test-progress-track"><div class="test-progress-fill" style="width:${pct}%"></div></div>
+        <div class="test-progress-track"><div class="test-progress-fill" style="width:${pct}%"><span class="test-progress-knob"></span></div></div>
         <div class="test-progress-label">سؤال ${i + 1} از ${test.questions.length}</div>
         <div class="test-question">${test.questions[i]}</div>
         <div class="test-options">
-          ${test.options.map(o => `<button type="button" class="test-option${picked === o.value ? ' is-picked' : ''}" data-value="${o.value}">${o.label}</button>`).join('')}
+          ${test.options.map((o, oi) => `<button type="button" class="test-option${picked === o.value ? ' is-picked' : ''}" data-value="${o.value}"><span class="test-option__nb">${(oi + 1).toLocaleString('fa-IR')}</span><span class="test-option__tx">${o.label}</span></button>`).join('')}
         </div>
         <button type="button" class="test-back" id="testBackBtn"${i === 0 ? ' disabled' : ''}>&larr; سؤال قبلی</button>`;
     }
