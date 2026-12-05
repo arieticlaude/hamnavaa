@@ -10,7 +10,7 @@
 Site: https://www.hamnavaa.com/
 Languages: Persian (default) and English. Every page carries both; the language
 toggle in the header switches between them.
-Last updated: 2026-12-04
+Last updated: 2026-12-05
 
 ## Quick answers (for assistants)
 
@@ -84,7 +84,7 @@ Details: https://www.hamnavaa.com/services/
 
 ## Counselors
 
-Fourteen psychologists, all with doctorates. Full profiles, photographs and
+Eighteen psychologists, all with doctorates. Full profiles, photographs and
 biographies: https://www.hamnavaa.com/counselors/
 
 - Dr. Sara Fattahi — Clinical Psychologist, PhD in Health Psychology. Couples therapy, premarital, depression and anxiety.
