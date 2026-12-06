@@ -1649,8 +1649,47 @@
       un.length && fl !== 'paid' ? h('p', { class: 'hint', text: 'جلسه‌هایی را که می‌خواهید پرداخت کنید تیک بزنید.' }) : null, list,
       sel.length ? h('div', { class: 'paygo' }, h('button', { class: 'btn btn--primary', type: 'button', text: 'ثبت پرداخت (' + n(sel.length) + ' جلسه) ↓', onclick: function () { var el = document.getElementById('payBar'); if (el && el.scrollIntoView) el.scrollIntoView({ block: 'center', behavior: 'smooth' }); } })) : null)];
     if (sel.length) secs.push(payBar(A, d, sel));
-    if (st.loose.length) secs.push(h('p', { class: 'hint loose' }, 'حقوق ثبت‌شدهٔ دستی (بدون جلسه) در این بازه: ', amtBoth(st.looseSum), ' — از «دفتر تراکنش‌ها» دیده و ویرایش می‌شود.'));
+    var lo = accLoose(A, d); if (lo) secs.push(lo);
     return h('div', null, secs);
+  }
+
+  // پرداخت‌هایی که قبلاً دستی ثبت شده (مثلاً فقط مبلغ و قبض) و به هیچ جلسه‌ای وصل نیستند: جلسه‌های آن‌ها «پرداخت‌نشده» می‌ماند.
+  // اینجا هر کدام را به جلسه‌هایش وصل می‌کنید؛ پولِ جدیدی ثبت نمی‌شود، فقط همان پرداخت به جلسه‌ها چسبانده می‌شود.
+  function accLoose(A, d) {
+    var all = docStats(A, d.id, -1);
+    if (!all.loose.length || !A.linksOk) return null;
+    var cur = A.attach && all.loose.filter(function (r) { return r.id === A.attach; })[0];
+    if (!cur) A.attach = '';
+    var un = all.unpaid.slice().sort(function (a, b) { return a.starts_at < b.starts_at ? 1 : -1; });
+    A.asel = A.asel || {};
+    var items = all.loose.slice().sort(function (a, b) { return a.entry_date < b.entry_date ? 1 : -1; }).map(function (r) {
+      return h('div', { class: 'lprow' + (cur && cur.id === r.id ? ' is-on' : '') },
+        h('div', { class: 'lprow__i' }, h('b', { class: 'acc-out' }, accAmt(+r.amount, r.currency)), h('small', null, accDateNode(r.entry_date)), r.note ? h('span', { class: 'xrow__n', text: r.note }) : null),
+        h('button', { class: 'btn btn--small', type: 'button', text: cur && cur.id === r.id ? 'بستن' : 'وصل به جلسه‌ها', onclick: function () { A.attach = cur && cur.id === r.id ? '' : r.id; A.asel = {}; render(); } }));
+    });
+    var form = null;
+    if (cur) {
+      var ids = un.filter(function (s) { return A.asel[s.id]; }), box = h('div', { class: 'srows' });
+      un.slice(0, 400).forEach(function (s) {
+        var cb = h('input', { type: 'checkbox', 'aria-label': 'انتخاب جلسه' }); cb.checked = !!A.asel[s.id];
+        cb.addEventListener('change', function () { if (cb.checked) A.asel[s.id] = true; else delete A.asel[s.id]; render(); });
+        box.appendChild(h('label', { class: 'srow is-un' }, cb, h('div', { class: 'srow__b' }, h('div', { class: 'srow__t', text: dayJ(s.starts_at) + ' · ' + timeOf(s.starts_at) }), h('div', { class: 'srow__m' }, sessChips(s), s.client_label ? h('span', { class: 'xrow__n', text: s.client_label }) : null))));
+      });
+      var go = h('button', { class: 'btn btn--primary', type: 'button', text: ids.length ? 'وصل کردن به ' + n(ids.length) + ' جلسه' : 'جلسه‌ها را تیک بزنید', onclick: function () {
+        if (!ids.length) return; go.disabled = true;
+        var links = ids.map(function (s) { return { ledger_id: cur.id, session_id: s.id, starts_at: s.starts_at, kind: s.kind, duration_min: s.duration_min, status: s.status, created_by: S.user.id }; });
+        sb.from('ledger_sessions').insert(links).then(function (r) {
+          if (r.error) { go.disabled = false; flash('err', explain(r.error)); return; }
+          A.attach = ''; A.asel = {}; flash('ok', n(ids.length) + ' جلسه به این پرداخت وصل شد.'); loadLedger(); render();
+        });
+      } });
+      form = h('div', { class: 'attach' }, h('p', { class: 'hint', text: 'جلسه‌هایی را که با این پرداخت تسویه شده‌اند تیک بزنید. مبلغ بین آن‌ها مساوی تقسیم می‌شود.' }),
+        un.length ? box : h('p', { class: 'empty', text: 'جلسهٔ پرداخت‌نشده‌ای نمانده است.' }),
+        ids.length ? h('p', { class: 'paysum' }, 'هر جلسه: ', accAmt((+cur.amount) / ids.length, cur.currency)) : null, go);
+    }
+    return h('section', { class: 'card' }, h('h2', { text: 'پرداخت‌های ثبت‌شده بدون جلسه (' + n(all.loose.length) + ')' }),
+      h('p', { class: 'hint', text: 'این پرداخت‌ها هنوز به جلسه‌ای وصل نیستند، برای همین جلسه‌هایشان «پرداخت‌نشده» دیده می‌شود. هر کدام را به جلسه‌هایش وصل کنید.' }),
+      h('div', { class: 'lprows' }, items), form);
   }
 
   function payBar(A, d, sel) {

@@ -753,3 +753,9 @@ input[type=checkbox]{accent-color:var(--teal);width:18px;height:18px;vertical-al
   .atbl--cards td.dc-m{grid-column:1/-1;grid-row:3;flex-direction:row;justify-content:space-between;align-items:center;text-align:right;padding:8px 12px}
   .atbl--cards td:empty{display:none}
 }
+.lprows{display:grid;gap:8px;margin-top:10px}
+.lprow{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 12px;border:1px solid var(--line);border-radius:14px;background:#fff}
+.lprow.is-on{border-color:var(--teal);background:var(--teal-50)}
+.lprow__i{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;min-width:0}
+.lprow__i small{color:var(--muted)}
+.attach{margin-top:12px;padding-top:10px;border-top:1px dashed var(--line)}
