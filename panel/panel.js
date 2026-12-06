@@ -1494,7 +1494,10 @@
             l.session_id ? null : h('span', { class: 'chip', text: 'جلسه بعداً حذف شده' }));
         })));
     }
-    return chips.length ? h('div', { class: 'payinfo' }, h('div', { class: 'chips' }, chips), det) : null;
+    // پرداختِ بدون جلسه: همین‌جا انتخاب کنید این قبض برای کدام جلسه‌هاست (به صفحهٔ همان مشاور می‌رود)
+    var pick = A.linksOk && !ls.length && r.counselor_id ? h('button', { class: 'btn btn--small', type: 'button', text: 'این پرداخت برای کدام جلسه‌هاست؟ انتخاب',
+      onclick: function () { A.sub = 'doctors'; A.dc = r.counselor_id; A.dm = -1; A.psel = {}; A.asel = {}; A.attach = r.id; render(); setTimeout(function () { var el = document.querySelector('.attach'); if (el && el.scrollIntoView) el.scrollIntoView({ block: 'start' }); else window.scrollTo(0, 0); }, 60); } }) : null;
+    return chips.length ? h('div', { class: 'payinfo' }, h('div', { class: 'chips' }, chips), pick, det) : null;
   }
   // آمار یک مشاور: جلسه‌های برگزارشده‌اش در ماه/سالِ انتخاب‌شده، کدام‌ها پرداخت شده و چقدر، و واریزی‌های ثبت‌شده برایش
   function docStats(A, cid, dm) {
