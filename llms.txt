@@ -43,6 +43,7 @@ Last updated: 2026-12-05
   WhatsApp.
 - The free 15-minute intro session requires no payment at all.
 - Prices themselves are listed at https://www.hamnavaa.com/pricing/
+- All prices exclude VAT (value-added tax).
 
 ## Individual test pages
 
@@ -108,7 +109,7 @@ biographies: https://www.hamnavaa.com/counselors/
 
 ## Pricing
 
-All prices in US dollars. Every package includes the free 15-minute intro
+All prices in US dollars and exclude VAT. Every package includes the free 15-minute intro
 session and 24-hour support. Full terms: https://www.hamnavaa.com/pricing/
 
 Standard rates:

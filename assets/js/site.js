@@ -5425,6 +5425,8 @@
     const faNum = s => String(s).replace(/[0-9]/g, d => '۰۱۲۳۴۵۶۷۸۹'[+d]);
     const usd = v => isEn() ? ('$' + v)
                             : (faNum(String(v).replace('.', '٫')) + ' دلار');
+    // every price on the payment page is quoted without VAT
+    const vat = () => isEn() ? 'excl. VAT' : 'بدون احتساب VAT';
 
     const pkgById = id => CFG.packages.find(p => p.id === id) || null;
 
@@ -5496,10 +5498,10 @@
     function waLink(pkg, method){
       const line = isEn()
         ? ('Hello. I would like to pay for: ' + pick(pkg, '') +
-           (pkg.custom ? '' : ' (' + pkg.usd + ' USD)') +
+           (pkg.custom ? '' : ' (' + pkg.usd + ' USD, excl. VAT)') +
            '. Please send me the account details.')
         : ('سلام. می‌خواهم هزینهٔ «' + pick(pkg, '') + '»' +
-           (pkg.custom ? '' : ' (' + usd(pkg.usd) + ')') +
+           (pkg.custom ? '' : ' (' + usd(pkg.usd) + '، بدون احتساب VAT)') +
            ' را پرداخت کنم. لطفاً شمارهٔ حساب را بفرستید.');
       return WA + '?text=' + encodeURIComponent(line);
     }
@@ -5548,6 +5550,7 @@
           : (isEn() ? (p.sessions > 1 ? (p.sessions + ' sessions · 45 min each')
                                       : '1 session · 45 minutes')
                     : (faNum(p.sessions) + ' جلسهٔ ۴۵ دقیقه‌ای'));
+        const noteVat = p.custom ? note : note + ' · ' + vat();
         const tag = p.popular
           ? '<span class="paypick__opt-tag">' + (isEn() ? 'Popular' : 'محبوب') + '</span>'
           : (p.student
@@ -5557,7 +5560,7 @@
           tag +
           '<span class="paypick__opt-name">' + name + '</span>' +
           '<span class="paypick__opt-' + (p.custom ? 'note' : 'price') + '">' + price + '</span>' +
-          (p.custom ? '' : '<span class="paypick__opt-note">' + note + '</span>'));
+          (p.custom ? '' : '<span class="paypick__opt-note">' + noteVat + '</span>'));
         b.addEventListener('click', () => { pkgId = p.id; render(); });
         pkgBox.appendChild(b);
       });
@@ -5622,7 +5625,7 @@
       const summary =
         '<p class="paypick__sum">' +
           '<b>' + pick(pkg, '') + '</b>' +
-          (price ? '<span class="paypick__sum-sep">•</span><b>' + price + '</b>' : '') +
+          (price ? '<span class="paypick__sum-sep">•</span><b>' + price + '</b> <span>(' + vat() + ')</span>' : '') +
           '<span class="paypick__sum-sep">•</span><span>' + pick(m, '') + '</span>' +
         '</p>';
 
@@ -5662,7 +5665,7 @@
         // up as "مبلغ مبلغی که…"
         const amount = pkg.custom
           ? (isEn() ? 'the agreed amount' : 'مبلغی که هماهنگ شده')
-          : (isEn() ? usd(pkg.usd) : 'مبلغ ' + usd(pkg.usd));
+          : (isEn() ? usd(pkg.usd) + ' (excl. VAT)' : 'مبلغ ' + usd(pkg.usd) + ' (بدون احتساب VAT)');
         // euro only makes sense where euro is actually an option
         const alt = (methodId === 'bank' && !pkg.custom)
           ? (isEn() ? ', or the equivalent in euros' : ' یا معادلش به یورو') : '';
@@ -5687,7 +5690,7 @@
       if (tgt.kind === 'address'){
         const amount = pkg.custom
           ? (isEn() ? 'the amount you agreed with us' : 'مبلغی که با ما هماهنگ کرده‌اید')
-          : (isEn() ? usd(pkg.usd) : 'مبلغ ' + usd(pkg.usd));
+          : (isEn() ? usd(pkg.usd) + ' (excl. VAT)' : 'مبلغ ' + usd(pkg.usd) + ' (بدون احتساب VAT)');
         outBox.innerHTML = summary +
           '<div class="paypick__addr"><code>' + tgt.value + '</code>' +
             '<button type="button" class="btn btn--ghost paypick__copy" data-copy>' +
