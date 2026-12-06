@@ -712,3 +712,44 @@ input[type=checkbox]{accent-color:var(--teal);width:18px;height:18px;vertical-al
 .paygo{position:sticky;bottom:16px;z-index:6;display:flex;justify-content:center;margin-top:10px;pointer-events:none}
 .paygo .btn{pointer-events:auto;box-shadow:0 14px 30px -12px rgba(22,57,50,.85)}
 @media (max-width:960px){.paygo{bottom:100px}}
+
+/* ── مشاورها و حقوق: شمارنده‌ها، فهرست کامل جلسه‌ها، کارت روی موبایل (بدون اسکرول افقی) ── */
+.dsum{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+.dsum__t{display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 6px;border:1px solid var(--line);border-radius:14px;background:#fff;font:inherit;cursor:pointer;color:inherit}
+.dsum__t b{font-size:22px;line-height:1.1}
+.dsum__t span{font-size:12.5px;color:var(--muted);font-weight:700}
+.dsum__t.is-ok b{color:var(--ok)}
+.dsum__t.is-warn b{color:var(--coral)}
+.dsum__t.is-on{border-color:var(--teal);box-shadow:0 0 0 2px var(--teal-50) inset;background:var(--teal-50)}
+.dsum__m{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 12px;padding:9px 12px;border:1px solid var(--line);border-radius:14px;background:#FDFBF6}
+.dsum__m span{font-size:13px;color:var(--muted);font-weight:700}
+.srows{display:grid;gap:8px;margin-top:10px}
+.srow{display:flex;align-items:flex-start;gap:10px;padding:9px 12px;border:1px solid var(--line);border-radius:14px;background:#fff;border-right:4px solid #E7B8B3}
+.srow.is-paid{border-right-color:#B5D9C3;background:#FBFDFB}
+.srow.is-un{cursor:pointer}
+.srow input{width:22px;height:22px;accent-color:var(--teal);flex:none;margin-top:2px}
+.srow__ok{flex:none;width:22px;height:22px;border-radius:50%;background:#DCEFE3;color:var(--ok);display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;margin-top:2px}
+.srow__b{flex:1;min-width:0;display:grid;gap:5px}
+.srow__t{font-weight:800;font-size:14px}
+.srow__m,.srow__p{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:13.5px}
+.srow__p small{color:var(--muted)}
+.tblwrap--cards{overflow-x:visible}
+@media (max-width:640px){
+  .tblwrap--cards{margin:10px 0 0;padding:0;overflow:visible}
+  .atbl--cards,.atbl--cards tbody,.atbl--cards tfoot{display:block;min-width:0;width:100%}
+  .atbl--cards thead{display:none}
+  .atbl--cards tr.dc-row,.atbl--cards tfoot tr{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:10px 12px;margin-bottom:10px;border:1px solid var(--line);border-radius:16px;background:#fff}
+  .atbl--cards tfoot tr{background:var(--teal-50)}
+  .atbl--cards td{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 4px;border:0;white-space:normal;text-align:center;border-radius:10px;background:#FDFBF6;font-size:15px;font-weight:800}
+  .atbl--cards td::before{content:attr(data-l);font-size:11.5px;font-weight:700;color:var(--muted)}
+  .atbl--cards td.dc-name{grid-column:1/3;grid-row:1;align-items:flex-start;justify-content:center;background:transparent;text-align:right;font-size:16px;padding:2px 0}
+  .atbl--cards td.dc-name::before{content:none}
+  .atbl--cards td.dc-go{grid-column:3;grid-row:1;background:transparent;padding:0;align-items:stretch;justify-content:center}
+  .atbl--cards td.dc-go::before{content:none}
+  .atbl--cards td.dc-go .btn{width:100%;padding-inline:6px}
+  .atbl--cards td.dc-n{grid-column:1;grid-row:2}
+  .atbl--cards td.dc-p{grid-column:2;grid-row:2}
+  .atbl--cards td.dc-u{grid-column:3;grid-row:2}
+  .atbl--cards td.dc-m{grid-column:1/-1;grid-row:3;flex-direction:row;justify-content:space-between;align-items:center;text-align:right;padding:8px 12px}
+  .atbl--cards td:empty{display:none}
+}

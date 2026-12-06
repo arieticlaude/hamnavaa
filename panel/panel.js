@@ -1555,20 +1555,27 @@
   }
 
   function accDocTable(A, dm, title) {
-    var docs = accDocs(A), tot = { un: 0, paid: {} };
+    // هر مشاور: چند جلسه، چندتا پرداخت‌شده، چندتا پرداخت‌نشده، حقوق پرداخت‌شده. روی موبایل هر مشاور یک کارت است (بدون اسکرول افقی)؛
+    // در صفحهٔ عریض همان جدول است. (کلاس atbl--cards + data-l در panel.css)
+    var docs = accDocs(A), tot = { n: 0, pn: 0, un: 0, paid: {} };
     var trs = docs.map(function (d) {
-      var st = docStats(A, d.id, dm);
-      tot.un += st.unpaidN; tot.paid = addMaps(tot.paid, st.paid);
-      return h('tr', { class: st.n || hasAmt(st.paid) ? '' : 'is-zero' }, h('td', null, h('b', { text: d.name })),
-        h('td', { class: st.unpaidN ? 'acc-neg' : '' }, st.unpaidN ? n(st.unpaidN) : '—'),
-        h('td', { class: 'acc-out' }, amtSplit(st.paid, false)), h('td', { class: 'acc-out' }, amtSplit(st.paid, true)),
-        h('td', null, h('button', { class: 'btn btn--small' + (st.unpaidN ? ' btn--primary' : ''), type: 'button', text: st.unpaidN ? 'پرداخت' : 'باز کردن', onclick: function () { A.sub = 'doctors'; A.dc = d.id; A.psel = {}; render(); window.scrollTo(0, 0); } })));
+      var st = docStats(A, d.id, dm), open = function () { A.sub = 'doctors'; A.dc = d.id; A.psel = {}; A.pfilter = st.unpaidN ? 'un' : 'all'; render(); window.scrollTo(0, 0); };
+      tot.n += st.n; tot.pn += st.paidN; tot.un += st.unpaidN; tot.paid = addMaps(tot.paid, st.paid);
+      return h('tr', { class: (st.n || hasAmt(st.paid) ? '' : 'is-zero') + ' dc-row' },
+        h('td', { class: 'dc-name' }, h('b', { text: d.name })),
+        h('td', { class: 'dc-n', 'data-l': 'جلسه‌ها' }, st.n ? n(st.n) : '—'),
+        h('td', { class: 'dc-p' + (st.paidN ? ' acc-in' : ''), 'data-l': 'پرداخت‌شده' }, st.paidN ? n(st.paidN) : '—'),
+        h('td', { class: 'dc-u' + (st.unpaidN ? ' acc-neg' : ''), 'data-l': 'پرداخت‌نشده' }, st.unpaidN ? n(st.unpaidN) : '—'),
+        h('td', { class: 'dc-m acc-out', 'data-l': 'حقوق پرداخت‌شده' }, amtBoth(st.paid)),
+        h('td', { class: 'dc-go' }, h('button', { class: 'btn btn--small' + (st.unpaidN ? ' btn--primary' : ''), type: 'button', text: st.unpaidN ? 'پرداخت' : 'باز کردن', onclick: open })));
     });
     return h('section', { class: 'card' }, h('h2', { text: title }),
-      docs.length ? h('div', { class: 'tblwrap' }, h('table', { class: 'atbl' },
-        h('thead', null, h('tr', null, ['مشاور', 'پرداخت‌نشده', 'حقوق پرداخت‌شده (ارزی)', 'حقوق پرداخت‌شده (تومانی)', ''].map(function (t) { return h('th', { text: t }); }))),
+      docs.length ? h('div', { class: 'tblwrap tblwrap--cards' }, h('table', { class: 'atbl atbl--cards' },
+        h('thead', null, h('tr', null, ['مشاور', 'جلسه‌ها', 'پرداخت‌شده', 'پرداخت‌نشده', 'حقوق پرداخت‌شده', ''].map(function (t) { return h('th', { text: t }); }))),
         h('tbody', null, trs),
-        h('tfoot', null, h('tr', null, h('td', { text: 'جمع' }), h('td', { text: n(tot.un) }), h('td', null, amtSplit(tot.paid, false)), h('td', null, amtSplit(tot.paid, true)), h('td')))))
+        h('tfoot', null, h('tr', { class: 'dc-row' }, h('td', { class: 'dc-name', text: 'جمع' }), h('td', { class: 'dc-n', 'data-l': 'جلسه‌ها', text: n(tot.n) }),
+          h('td', { class: 'dc-p', 'data-l': 'پرداخت‌شده', text: n(tot.pn) }), h('td', { class: 'dc-u', 'data-l': 'پرداخت‌نشده', text: n(tot.un) }),
+          h('td', { class: 'dc-m', 'data-l': 'حقوق پرداخت‌شده' }, amtBoth(tot.paid)), h('td', { class: 'dc-go' })))))
         : h('p', { class: 'empty', text: 'هنوز مشاوری ثبت نشده.' }));
   }
 
@@ -1592,37 +1599,56 @@
     return h('div', null, head, accDoctor(A, me));
   }
 
-  // یک مشاور: جلسه‌های پرداخت‌نشده را تیک می‌زنید، تومانی یا ارزی را انتخاب می‌کنید، مبلغ را می‌نویسید، ثبت
+  // یک مشاور: بالا شمارنده‌ها (جلسه‌ها، پرداخت‌شده، پرداخت‌نشده، جمع حقوق) و پایین فهرست کاملِ همهٔ جلسه‌ها با تاریخ و وضعیت پرداخت.
+  // جلسه‌های پرداخت‌نشده را تیک می‌زنید، تومانی یا ارزی را انتخاب می‌کنید، مبلغ را می‌نویسید، ثبت.
   function accDoctor(A, d) {
-    var st = docStats(A, d.id, A.dm), CAP = 300;
-    var un = st.unpaid.slice().sort(function (a, b) { return a.starts_at < b.starts_at ? -1 : 1; });
-    var paid = st.list.filter(function (s) { return A.paidSess[s.id]; }).sort(function (a, b) { return a.starts_at < b.starts_at ? 1 : -1; });
+    var st = docStats(A, d.id, A.dm), CAP = 400;
+    var byDate = function (a, b) { return a.starts_at < b.starts_at ? 1 : -1; };                 // تازه‌ترین بالا
+    var un = st.unpaid.slice().sort(byDate);
+    var paid = st.list.filter(function (s) { return A.paidSess[s.id]; }).sort(byDate);
+    var fl = A.pfilter === 'un' || A.pfilter === 'paid' ? A.pfilter : 'all';
     A.psel = A.psel || {};
     var ids = {}; un.forEach(function (s) { ids[s.id] = 1; });
     Object.keys(A.psel).forEach(function (k) { if (!ids[k]) delete A.psel[k]; });
     var sel = un.filter(function (s) { return A.psel[s.id]; });
+    var setFl = function (k) { return function () { A.pfilter = k; render(); }; };
+    var tile = function (k, num, label, cls) {
+      return h('button', { class: 'dsum__t' + (cls ? ' ' + cls : '') + (fl === k ? ' is-on' : ''), type: 'button', 'aria-pressed': fl === k ? 'true' : 'false', onclick: setFl(k) },
+        h('b', { text: n(num) }), h('span', { text: label }));
+    };
+    var sum = h('div', { class: 'dsum' }, tile('all', st.n, 'جلسه‌ها'), tile('paid', st.paidN, 'پرداخت‌شده', 'is-ok'), tile('un', st.unpaidN, 'پرداخت‌نشده', st.unpaidN ? 'is-warn' : ''),
+      h('div', { class: 'dsum__m' }, h('span', { text: 'جمع حقوق پرداخت‌شده' }), h('b', { class: 'acc-out' }, amtBoth(st.paid))));
 
-    var list;
-    if (!un.length) list = h('p', { class: 'empty', text: st.n ? '✓ همهٔ جلسه‌ها پرداخت شده‌اند.' : 'جلسهٔ برگزارشده‌ای در این بازه نیست.' });
-    else {
-      var box = h('div', { class: 'psel psel--tall' });
-      un.slice(0, CAP).forEach(function (s) {
-        var cb = h('input', { type: 'checkbox', 'aria-label': 'انتخاب جلسه' }); cb.checked = !!A.psel[s.id];
+    var shown = fl === 'un' ? un : fl === 'paid' ? paid : st.list.slice().sort(byDate);
+    // یک ردیف کامل: تاریخ و ساعت، نوع و وضعیت جلسه، نام/کد مراجع، و پرداخت‌شده یا نه (با مبلغ و تاریخ پرداخت)
+    var row = function (s) {
+      var lid = A.paidSess[s.id], r = lid && A.rowById[lid], k = lid ? ((A.links[lid] || []).length || 1) : 1, cb = null;
+      if (!lid) {
+        cb = h('input', { type: 'checkbox', 'aria-label': 'انتخاب جلسه' }); cb.checked = !!A.psel[s.id];
         cb.addEventListener('change', function () { if (cb.checked) A.psel[s.id] = true; else delete A.psel[s.id]; render(); });
-        box.appendChild(h('label', { class: 'psel__r' }, cb, sessRow(s)));
-      });
-      list = h('div', null,
-        h('div', { class: 'acc-ctl' }, h('button', { class: 'btn btn--small', type: 'button', text: 'انتخاب همه', onclick: function () { un.slice(0, CAP).forEach(function (s) { A.psel[s.id] = true; }); render(); } }),
-          sel.length ? h('button', { class: 'btn btn--small', type: 'button', text: 'برداشتن همه', onclick: function () { A.psel = {}; render(); } }) : null),
-        box, un.length > CAP ? h('p', { class: 'hint', text: 'فقط ' + n(CAP) + ' جلسهٔ اول نشان داده شد؛ ماه را مشخص کنید.' }) : null);
-    }
-    var secs = [h('section', { class: 'card' }, h('h2', { text: d.name + ' — جلسه‌های پرداخت‌نشده (' + n(un.length) + ')' }),
-      un.length ? h('p', { class: 'hint', text: 'جلسه‌هایی را که می‌خواهید پرداخت کنید تیک بزنید.' }) : null, list,
+      }
+      var body = h('div', { class: 'srow__b' },
+        h('div', { class: 'srow__t', text: dayJ(s.starts_at) + ' · ' + timeOf(s.starts_at) }),
+        h('div', { class: 'srow__m' }, sessChips(s), s.client_label ? h('span', { class: 'xrow__n', text: s.client_label }) : null),
+        lid ? h('div', { class: 'srow__p' }, h('span', { class: 'chip chip--ok', text: 'پرداخت‌شده' }), r ? h('b', { class: 'acc-out' }, accAmt((+r.amount) / k, r.currency)) : null,
+            r ? h('small', null, accDateNode(r.entry_date)) : null,
+            h('button', { class: 'linkbtn', type: 'button', text: 'لغو پرداخت', onclick: function () { unpay(A, lid); } }))
+          : h('div', { class: 'srow__p' }, h('span', { class: 'chip chip--warn', text: 'پرداخت‌نشده' })));
+      return h(lid ? 'div' : 'label', { class: 'srow ' + (lid ? 'is-paid' : 'is-un') }, cb || h('span', { class: 'srow__ok', 'aria-hidden': 'true', text: '✓' }), body);
+    };
+    var list;
+    if (!st.n) list = h('p', { class: 'empty', text: 'جلسهٔ برگزارشده‌ای در این بازه نیست.' });
+    else if (!shown.length) list = h('p', { class: 'empty', text: fl === 'un' ? '✓ همهٔ جلسه‌ها پرداخت شده‌اند.' : 'هنوز جلسه‌ای پرداخت نشده است.' });
+    else list = h('div', null,
+      fl !== 'paid' && un.length ? h('div', { class: 'acc-ctl' }, h('button', { class: 'btn btn--small', type: 'button', text: 'انتخاب همهٔ پرداخت‌نشده‌ها', onclick: function () { un.slice(0, CAP).forEach(function (s) { A.psel[s.id] = true; }); render(); } }),
+        sel.length ? h('button', { class: 'btn btn--small', type: 'button', text: 'برداشتن همه', onclick: function () { A.psel = {}; render(); } }) : null) : null,
+      h('div', { class: 'srows' }, shown.slice(0, CAP).map(row)),
+      shown.length > CAP ? h('p', { class: 'hint', text: 'فقط ' + n(CAP) + ' جلسهٔ اول نشان داده شد؛ ماه را مشخص کنید.' }) : null);
+    var tt = fl === 'un' ? 'جلسه‌های پرداخت‌نشده' : fl === 'paid' ? 'جلسه‌های پرداخت‌شده' : 'همهٔ جلسه‌ها';
+    var secs = [h('section', { class: 'card' }, h('h2', { text: d.name + ' — ' + tt + ' (' + n(shown.length) + ')' }), sum,
+      un.length && fl !== 'paid' ? h('p', { class: 'hint', text: 'جلسه‌هایی را که می‌خواهید پرداخت کنید تیک بزنید.' }) : null, list,
       sel.length ? h('div', { class: 'paygo' }, h('button', { class: 'btn btn--primary', type: 'button', text: 'ثبت پرداخت (' + n(sel.length) + ' جلسه) ↓', onclick: function () { var el = document.getElementById('payBar'); if (el && el.scrollIntoView) el.scrollIntoView({ block: 'center', behavior: 'smooth' }); } })) : null)];
     if (sel.length) secs.push(payBar(A, d, sel));
-    if (paid.length) secs.push(h('section', { class: 'card' }, h('details', null,
-      h('summary', null, 'پرداخت‌شده‌ها (' + n(paid.length) + ') — جمع: ', amtBoth(st.bySess)),
-      h('div', { class: 'prows' }, paid.slice(0, 150).map(function (s) { return paidRow(A, s); })))));
     if (st.loose.length) secs.push(h('p', { class: 'hint loose' }, 'حقوق ثبت‌شدهٔ دستی (بدون جلسه) در این بازه: ', amtBoth(st.looseSum), ' — از «دفتر تراکنش‌ها» دیده و ویرایش می‌شود.'));
     return h('div', null, secs);
   }
