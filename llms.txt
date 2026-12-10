@@ -106,6 +106,7 @@ biographies: https://www.hamnavaa.com/counselors/
 - Dr. Hossein Mokhtari — Clinical Psychologist and Psychotherapist; doctorate in clinical psychology, MA in clinical psychology. Schema therapy, transactional analysis, couples therapy, interpersonal relationships.
 - Dr. Neshat Gholamipour — Adult Psychotherapist, PhD in Psychology. Schema therapy, personality disorders, anxiety and depression, OCD.
 - Dr. Leila Jabbari — Psychotherapist, PhD in Health Psychology. CBT, couples therapy, PTC, mental health in older age, support for people with chronic illness.
+- Dr. Mahsa Moghaddam — Clinical Psychologist, PhD in Health Psychology. Children, adolescents and families; ADHD, anxiety, OCD, depression, developmental disorders; behavioural therapy, CBT and schema therapy.
 
 ## Pricing
 
@@ -196,6 +197,7 @@ Overview and time-zone guide: https://www.hamnavaa.com/countries/ (English: http
 - Dr. Hossein Mokhtari: https://www.hamnavaa.com/en/counselors/hossein-mokhtari/ (Persian: https://www.hamnavaa.com/counselors/hossein-mokhtari/)
 - Dr. Neshat Gholamipour: https://www.hamnavaa.com/en/counselors/neshat-gholamipour/ (Persian: https://www.hamnavaa.com/counselors/neshat-gholamipour/)
 - Dr. Leila Jabbari: https://www.hamnavaa.com/en/counselors/leila-jabbari/ (Persian: https://www.hamnavaa.com/counselors/leila-jabbari/)
+- Dr. Mahsa Moghaddam: https://www.hamnavaa.com/en/counselors/mahsa-moghaddam/ (Persian: https://www.hamnavaa.com/counselors/mahsa-moghaddam/)
 <!-- /cns-pages -->
 
 ## Blog articles in English
