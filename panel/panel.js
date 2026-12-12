@@ -1933,7 +1933,7 @@
     var amt = h('input', { class: 'input', dir: 'ltr', inputmode: 'decimal', value: f.amount, placeholder: 'مثلاً 26.90', required: true, 'aria-label': 'مبلغ' });
     amt.addEventListener('input', function () { f.amount = amt.value; var v = parseFloat(normNum(amt.value)); msg.textContent = isFinite(v) && v > 0 ? 'مبلغ: ' + money(v) + ' ' + (f.currency === 'IRT' ? 'تومان' : f.currency) : ''; });
     var amtLbl = h('label', { text: 'مبلغ' }), presetBox = h('div', { class: 'presets', role: 'group', 'aria-label': 'مبلغ‌های آماده' });
-    var PRESETS = [['26.90', 'تک‌جلسه', 'session'], ['71.70', 'پکیج ۳ جلسه', 'package'], ['109.50', 'پکیج ۵ جلسه', 'package'], ['15.90', 'دانشجو', 'session'], ['35.70', 'دانشجو ۳ جلسه', 'package']];
+    var PRESETS = [['26.90', 'تک‌جلسه', 'session'], ['71.70', 'پکیج ۳ جلسه', 'package'], ['109.50', 'پکیج ۵ جلسه', 'package'], ['19.99', 'دانشجو', 'session'], ['54.99', 'دانشجو ۳ جلسه', 'package']];
     function amtUi() {
       var irr = f.account === 'irr';
       amtLbl.textContent = irr ? 'مبلغ (به تومان)' : 'مبلغ (' + f.currency + ')';
