@@ -17,7 +17,7 @@ Last updated: 2026-12-05
 - Is there an online therapist who speaks Persian for Iranians living abroad? Yes. Hamnavaa offers online psychology counseling in Persian (Farsi) by video or phone to Persian speakers in any country; country pages are listed below.
 - Is the first session free? Yes. The first 15-minute pre-consultation is free; it is an introduction, not a therapy session. A full session lasts 45 minutes.
 - How do sessions work? By video or phone call, chosen by the client. There is no physical office. Booking starts with the request form on the home page, which hands off to WhatsApp; there is no open self-serve calendar.
-- Who are the therapists? A team of 18 Persian-speaking psychologists and counselors, many with doctorates; each has a profile page listed below. Their professional licences are Iranian; sessions are private-pay online counseling and are not a substitute for locally regulated treatment, medication prescriptions or official certificates in the client's country of residence.
+- Who are the therapists? A team of 20 Persian-speaking psychologists, counselors and a psychiatrist, many with doctorates; each has a profile page listed below. Their professional licences are Iranian; sessions are private-pay online counseling and are not a substitute for locally regulated treatment, medication prescriptions or official certificates in the client's country of residence.
 - What is the name? The practice is "Hamnavaa" (هم‌نوا, also typed همنوا). "Hamnava" is a common misspelling of the same practice; the website hamnava.com (one a) is unrelated.
 - What does it cost? Single sessions, 3- and 5-session packages and a student discount are listed on https://www.hamnavaa.com/pricing/ (English: https://www.hamnavaa.com/en/pricing/); that page is authoritative.
 - What topics are covered? Individual, couples, family, child and adolescent counseling, stress and anxiety, depression, life coaching and life skills (two separate services). Free self-assessments and Persian articles that cite their research sources are also on the site.
@@ -80,12 +80,13 @@ Counseling is offered across these areas:
 - Life skills
 - Interpersonal relationships
 - OCD (obsessive-compulsive disorder)
+- Psychiatry (psychiatric assessment, psychotherapy and combined treatment with a specialist psychiatrist)
 
 Details: https://www.hamnavaa.com/services/
 
 ## Counselors
 
-Eighteen psychologists, all with doctorates. Full profiles, photographs and
+Twenty specialists: nineteen psychologists, all with doctorates, and one psychiatrist. Full profiles, photographs and
 biographies: https://www.hamnavaa.com/counselors/
 
 - Dr. Sara Fattahi — Clinical Psychologist, PhD in Health Psychology. Couples therapy, premarital, depression and anxiety.
@@ -107,6 +108,7 @@ biographies: https://www.hamnavaa.com/counselors/
 - Dr. Neshat Gholamipour — Adult Psychotherapist, PhD in Psychology. Schema therapy, personality disorders, anxiety and depression, OCD.
 - Dr. Leila Jabbari — Psychotherapist, PhD in Health Psychology. CBT, couples therapy, PTC, mental health in older age, support for people with chronic illness.
 - Dr. Mahsa Moghaddam — Clinical Psychologist, PhD in Health Psychology. Children, adolescents and families; ADHD, anxiety, OCD, depression, developmental disorders; behavioural therapy, CBT and schema therapy.
+- Dr. Farhad Farnaghi — Psychiatrist, Psychotherapist and Psychoanalyst; psychiatry specialty from Tehran University of Medical Sciences, 30+ years in medicine. Anxiety and panic, depression, OCD, trauma, attachment and relationship problems, personality disorders; psychodynamic therapy, psychoanalysis, individual and couples therapy.
 
 ## Pricing
 
@@ -132,9 +134,9 @@ starting point rather than a diagnosis: https://www.hamnavaa.com/tests/
 ## Pages
 
 - https://www.hamnavaa.com/ — home, how it works, request form, FAQ
-- https://www.hamnavaa.com/services/ — the nine counseling areas
+- https://www.hamnavaa.com/services/ — the twelve counseling areas
 - https://www.hamnavaa.com/about/ — about the practice
-- https://www.hamnavaa.com/counselors/ — the eighteen psychologists
+- https://www.hamnavaa.com/counselors/ — the twenty specialists
 - https://www.hamnavaa.com/tests/ — free psychology self-assessments
 - https://www.hamnavaa.com/reviews/ — client feedback
 - https://www.hamnavaa.com/pricing/ — rates and payment methods
@@ -198,6 +200,7 @@ Overview and time-zone guide: https://www.hamnavaa.com/countries/ (English: http
 - Dr. Neshat Gholamipour: https://www.hamnavaa.com/en/counselors/neshat-gholamipour/ (Persian: https://www.hamnavaa.com/counselors/neshat-gholamipour/)
 - Dr. Leila Jabbari: https://www.hamnavaa.com/en/counselors/leila-jabbari/ (Persian: https://www.hamnavaa.com/counselors/leila-jabbari/)
 - Dr. Mahsa Moghaddam: https://www.hamnavaa.com/en/counselors/mahsa-moghaddam/ (Persian: https://www.hamnavaa.com/counselors/mahsa-moghaddam/)
+- Dr. Farhad Farnaghi: https://www.hamnavaa.com/en/counselors/farhad-farnaghi/ (Persian: https://www.hamnavaa.com/counselors/farhad-farnaghi/)
 <!-- /cns-pages -->
 
 ## Blog articles in English

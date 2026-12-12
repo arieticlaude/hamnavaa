@@ -79,7 +79,7 @@
   "@type": "ItemList",
   "name": "Hamnavaa counseling services",
   "url": "https://www.hamnavaa.com/en/services/",
-  "numberOfItems": 11,
+  "numberOfItems": 12,
   "itemListElement": [
     {
       "@type": "ListItem",
@@ -333,6 +333,29 @@
           ]
         }
       }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "item": {
+        "@type": "Service",
+        "name": "Psychiatry",
+        "alternateName": "روان‌پزشکی",
+        "description": "Psychiatric assessment, psychotherapy and combined treatment for anxiety, depression, OCD, trauma and personality disorders.",
+        "serviceType": "Psychiatry",
+        "provider": {
+          "@id": "https://www.hamnavaa.com/#business"
+        },
+        "areaServed": "Worldwide",
+        "availableChannel": {
+          "@type": "ServiceChannel",
+          "serviceUrl": "https://www.hamnavaa.com/en/",
+          "availableLanguage": [
+            "fa",
+            "en"
+          ]
+        }
+      }
     }
   ]
 }
@@ -458,6 +481,8 @@
 <span data-i18n="en" lang="en">Interpersonal Relationships</span></span></button>
         <button type="button" class="topic-card" data-modal="service-ocd"><img class="il" src="/assets/img/il/service-ocd.webp" width="640" height="480" loading="lazy" decoding="async" alt="زنی نشسته و در فکر، با گره‌ای از افکار تکرارشونده بالای سرش که به سمت درمانگر باز می‌شود" data-alt-fa="زنی نشسته و در فکر، با گره‌ای از افکار تکرارشونده بالای سرش که به سمت درمانگر باز می‌شود" data-alt-en="A woman sitting in thought, a knot of repeating thoughts above her unravelling toward a therapist"><span class="topic-card__label"><span data-i18n="fa" lang="fa">وسواس</span>
 <span data-i18n="en" lang="en">OCD</span></span></button>
+        <button type="button" class="topic-card" data-modal="service-psychiatry"><img class="il" src="/assets/img/il/service-psychiatry.webp" width="640" height="480" loading="lazy" decoding="async" alt="روان‌پزشکی میانسال با موی خاکستری در صندلی راحتی، در حال یادداشت‌برداری در اتاقی آرام" data-alt-fa="روان‌پزشکی میانسال با موی خاکستری در صندلی راحتی، در حال یادداشت‌برداری در اتاقی آرام" data-alt-en="A grey-haired psychiatrist in an armchair, taking notes in a quiet consulting room"><span class="topic-card__label"><span data-i18n="fa" lang="fa">روان‌پزشکی</span>
+<span data-i18n="en" lang="en">Psychiatry</span></span></button>
       </div>
 
       <!-- Hidden general-overview content for the service modal (reuses the counselor modal machinery) -->
@@ -723,6 +748,35 @@
 <span data-i18n="en" lang="en">Anxiety and avoidance alongside OCD</span></li>
           <li><span data-i18n="fa" lang="fa">اثر وسواس بر خانواده و روابط</span>
 <span data-i18n="en" lang="en">The effect of OCD on family and relationships</span></li>
+        </ul>
+      </template>
+
+      <template id="modal-data-service-psychiatry">
+        <h3><span data-i18n="fa" lang="fa">روان‌پزشکی</span>
+<span data-i18n="en" lang="en">Psychiatry</span></h3>
+        <p class="modal-subtitle"><span data-i18n="fa" lang="fa">ارزیابی روان‌پزشکی، روان‌درمانی و درمان تلفیقی</span>
+<span data-i18n="en" lang="en">Psychiatric assessment, psychotherapy and combined treatment</span></p>
+        <p><span data-i18n="fa" lang="fa">روان‌پزشک پزشکی است که پس از دورهٔ پزشکی، تخصص اختلال‌های روان را گذرانده است. در جلسهٔ روان‌پزشکی، نشانه‌ها و سابقهٔ شما هم از نگاه پزشکی و هم از نگاه روان‌شناختی بررسی می‌شود و بر آن پایه، روان‌درمانی، و در صورت نیاز بررسی درمان دارویی، یا ترکیبی از هر دو، پیشنهاد می‌شود. این خدمت برای کسانی مناسب است که نشانه‌هایشان شدید یا طولانی است، با مشاورهٔ معمول بهتر نشده، یا می‌خواهند دربارهٔ نیاز به درمان دارویی نظر پزشک متخصص بگیرند.</span>
+<span data-i18n="en" lang="en">A psychiatrist is a medical doctor who has completed specialist training in mental disorders. In a psychiatric session your symptoms and history are looked at from both a medical and a psychological point of view, and on that basis psychotherapy, a medication review where needed, or a combination of the two is proposed. It suits people whose symptoms are severe or long-lasting, who have not improved with usual counseling, or who want a specialist doctor’s opinion on whether medication is needed.</span></p>
+        <div class="modal-section-title"><span data-i18n="fa" lang="fa">موضوعاتی که معمولاً بررسی می‌شود</span>
+<span data-i18n="en" lang="en">Topics commonly explored</span></div>
+        <ul>
+            <li><span data-i18n="fa" lang="fa">ارزیابی و تشخیص روان‌پزشکی</span>
+<span data-i18n="en" lang="en">Psychiatric assessment and diagnosis</span></li>
+            <li><span data-i18n="fa" lang="fa">اضطراب، حملات پانیک و اضطراب مزمن</span>
+<span data-i18n="en" lang="en">Anxiety, panic attacks and chronic anxiety</span></li>
+            <li><span data-i18n="fa" lang="fa">افسردگی و اختلال‌های خلقی</span>
+<span data-i18n="en" lang="en">Depression and mood disorders</span></li>
+            <li><span data-i18n="fa" lang="fa">وسواس فکری و عملی</span>
+<span data-i18n="en" lang="en">Obsessive-compulsive disorder</span></li>
+            <li><span data-i18n="fa" lang="fa">تروما و تجربه‌های آسیب‌زای روانی</span>
+<span data-i18n="en" lang="en">Trauma and distressing experiences</span></li>
+            <li><span data-i18n="fa" lang="fa">اختلال‌های شخصیت و دشواری در تنظیم هیجان</span>
+<span data-i18n="en" lang="en">Personality disorders and difficulty regulating emotions</span></li>
+            <li><span data-i18n="fa" lang="fa">روان‌درمانی روان‌پویشی و روان‌کاوی</span>
+<span data-i18n="en" lang="en">Psychodynamic psychotherapy and psychoanalysis</span></li>
+            <li><span data-i18n="fa" lang="fa">بررسی نیاز به درمان دارویی و پیگیری آن</span>
+<span data-i18n="en" lang="en">Reviewing whether medication is needed, and follow-up</span></li>
         </ul>
       </template>
 
