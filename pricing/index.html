@@ -202,6 +202,34 @@
           "@id": "https://www.hamnavaa.com/#business"
         }
       }
+    },
+    {
+      "@type": "Offer",
+      "name": "جلسهٔ روان‌پزشک",
+      "alternateName": "Psychiatrist Session",
+      "description": "یک جلسهٔ روان‌پزشکی با دکتر فرهاد فرنقی",
+      "price": "40.00",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "url": "https://www.hamnavaa.com/pricing/",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "40.00",
+        "priceCurrency": "USD",
+        "valueAddedTaxIncluded": false,
+        "referenceQuantity": {
+          "@type": "QuantitativeValue",
+          "value": 1,
+          "unitText": "session"
+        }
+      },
+      "itemOffered": {
+        "@type": "Service",
+        "name": "روان‌پزشکی",
+        "provider": {
+          "@id": "https://www.hamnavaa.com/#business"
+        }
+      }
     }
   ]
 }
@@ -327,6 +355,8 @@
 <span data-i18n="en" lang="en">Session Pricing</span></button>
         <button type="button" class="pricing-tab" data-tab="student"><span data-i18n="fa" lang="fa">تخفیف دانشجویی</span>
 <span data-i18n="en" lang="en">Student Discount</span></button>
+        <button type="button" class="pricing-tab" data-tab="psychiatrist"><span data-i18n="fa" lang="fa">روان‌پزشک</span>
+<span data-i18n="en" lang="en">Psychiatrist</span></button>
       </div>
 
       <div class="pricing-panel is-active" data-panel="standard">
@@ -442,6 +472,33 @@
         </div>
         <p class="section__note reveal" style="margin-top:24px;"><span data-i18n="fa" lang="fa">* تخفیف دانشجویی نیازمند ارائه‌ی مدرک دانشجویی معتبر در زمان هماهنگی جلسه است.</span>
 <span data-i18n="en" lang="en">* The student discount requires a valid student ID at the time of scheduling.</span></p>
+      </div>
+
+      <div class="pricing-panel" data-panel="psychiatrist">
+        <div class="pricing-tiers reveal stagger">
+          <div class="pricing-tier">
+            <div class="pricing-tier__head"><span data-i18n="fa" lang="fa">جلسهٔ روان‌پزشک</span>
+<span data-i18n="en" lang="en">Psychiatrist Session</span></div>
+            <div class="pricing-tier__body">
+              <div class="pricing-tier__price">$40.00 <span data-i18n="fa" lang="fa">/ هر جلسه</span>
+<span data-i18n="en" lang="en">/ session</span></div>
+              <div class="pricing-tier__total"><span data-i18n="fa" lang="fa">جمع: ۴۰٫۰۰ دلار آمریکا (بدون احتساب VAT)</span>
+<span data-i18n="en" lang="en">Total: $40.00 USD (excl. VAT)</span></div>
+              <ul class="pricing-tier__list">
+                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M4 12l5 5L20 6" stroke="#3D6B61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="fa" lang="fa">یک جلسهٔ روان‌پزشکی با دکتر فرهاد فرنقی</span>
+<span data-i18n="en" lang="en">One psychiatric session with Dr. Farhad Farnaghi</span></li>
+                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M4 12l5 5L20 6" stroke="#3D6B61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="fa" lang="fa">جلسه آشنایی اولیه رایگان ۱۵ دقیقه‌ای</span>
+<span data-i18n="en" lang="en">Free 15-minute initial pre-consultation session</span></li>
+                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M4 12l5 5L20 6" stroke="#3D6B61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="fa" lang="fa">پشتیبانی ۲۴ ساعته</span>
+<span data-i18n="en" lang="en">24-hour support</span></li>
+              </ul>
+              <a data-link data-page="home" href="../index.html#request" class="btn btn--ghost"><span data-i18n="fa" lang="fa">انتخاب این جلسه</span>
+<span data-i18n="en" lang="en">Choose this session</span></a>
+            </div>
+          </div>
+        </div>
+        <p class="section__note reveal" style="margin-top:24px;"><span data-i18n="fa" lang="fa">* جلسه‌های روان‌پزشکی با دکتر فرهاد فرنقی برگزار می‌شود.</span>
+<span data-i18n="en" lang="en">* Psychiatric sessions are held with Dr. Farhad Farnaghi.</span></p>
       </div>
 
       <p class="section__note reveal"><span data-i18n="fa" lang="fa">* هزینه‌ها در زمان هماهنگی جلسه به‌صورت شفاف اعلام می‌شود. همهٔ مبالغ بدون احتساب مالیات بر ارزش افزوده (VAT) است.</span>

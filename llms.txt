@@ -108,7 +108,7 @@ biographies: https://www.hamnavaa.com/counselors/
 - Dr. Neshat Gholamipour — Adult Psychotherapist, PhD in Psychology. Schema therapy, personality disorders, anxiety and depression, OCD.
 - Dr. Leila Jabbari — Psychotherapist, PhD in Health Psychology. CBT, couples therapy, PTC, mental health in older age, support for people with chronic illness.
 - Dr. Mahsa Moghaddam — Clinical Psychologist, PhD in Health Psychology. Children, adolescents and families; ADHD, anxiety, OCD, depression, developmental disorders; behavioural therapy, CBT and schema therapy.
-- Dr. Farhad Farnaghi — Psychiatrist, Psychotherapist and Psychoanalyst; psychiatry specialty from Tehran University of Medical Sciences, 30+ years in medicine. Anxiety and panic, depression, OCD, trauma, attachment and relationship problems, personality disorders; psychodynamic therapy, psychoanalysis, individual and couples therapy.
+- Dr. Farhad Farnaghi — Psychiatrist, Psychotherapist and Psychoanalyst; psychiatry specialty from Tehran University of Medical Sciences, 30+ years in medicine. Anxiety and panic, depression, OCD, trauma, attachment and relationship problems, personality disorders; psychodynamic therapy, psychoanalysis, individual and couples therapy. Licensed to practise in Iran and Germany.
 
 ## Pricing
 
@@ -120,6 +120,8 @@ Standard rates:
 - Single session — $26.90 per session. Total $26.90.
 - 3-session package — $23.90 per session. Total $71.70.
 - 5-session package — $21.90 per session. Total $109.50.
+
+Psychiatrist session (Dr. Farhad Farnaghi) — $40.00 per session. Total $40.00.
 
 Student rates (proof of enrolment required):
 
