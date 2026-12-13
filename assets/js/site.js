@@ -5359,7 +5359,29 @@
       else if (act === 'new') showStart();
     }
 
+    // For its first 4 seconds the chess window shows a dedication (photo + name), then fades into the board.
+    let splashTimer = null;
+    function clearSplash(){
+      clearTimeout(splashTimer); splashTimer = null;
+      const old = els.box.querySelector('.chess-splash');
+      if (old) old.remove();
+    }
+    function showSplash(){
+      clearSplash();
+      const sp = document.createElement('div');
+      sp.className = 'chess-splash';
+      sp.innerHTML =
+        '<img class="chess-splash__photo" src="/assets/img/abbas-borhani-portrait.webp" width="512" height="512" alt="دکتر عباس برهانی / Dr. Abbas Borhani">' +
+        '<div class="chess-splash__name"><span data-i18n="fa" lang="fa">دکتر عباس برهانی</span><span data-i18n="en" lang="en">Dr. Abbas Borhani</span></div>';
+      els.box.appendChild(sp);
+      splashTimer = setTimeout(() => {
+        sp.classList.add('is-leaving');
+        splashTimer = setTimeout(clearSplash, 600);
+      }, 3400);
+    }
+
     function openChess(){
+      showSplash();
       overlay.classList.add('is-open');
       overlay.setAttribute('aria-hidden', 'false');
       document.body.style.overflow = 'hidden';
@@ -5369,6 +5391,7 @@
       if (!sanList.length && !els.box.querySelector('.chess-sheet')) showStart();
     }
     function closeChess(){
+      clearSplash();
       overlay.classList.remove('is-open');
       overlay.setAttribute('aria-hidden', 'true');
       document.body.style.overflow = '';
