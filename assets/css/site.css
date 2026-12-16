@@ -600,6 +600,7 @@
   .pricing-tier__price{font-family:'Markazi Text',serif; font-size:1.9rem; font-weight:700; color:var(--teal-deep);}
   .pricing-tier__price span{font-size:0.95rem; font-family:'Vazirmatn',sans-serif; font-weight:600; color:var(--muted);}
   .pricing-tier__total{font-size:0.86rem; color:var(--muted); margin-top:6px;}
+  .pricing-tier__vat{font-size:0.9rem; font-weight:700; color:#163932; margin-top:4px;}
   .pricing-tier__list{margin-top:20px; display:flex; flex-direction:column; gap:11px; text-align:right;}
   .pricing-tier__list li{display:flex; align-items:center; gap:8px; font-size:0.88rem; color:var(--ink);}
   .pricing-tier__list svg{flex-shrink:0;}

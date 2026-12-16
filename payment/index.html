@@ -30,7 +30,7 @@
 <meta name="twitter:title" content="پرداخت آنلاین همنوا | تسویه امن جلسات مشاوره">
 <meta name="twitter:description" content="پرداخت آنلاین جلسات مشاوره همنوا: کارت بانکی، پی‌پال، حواله بانکی و تتر.">
 <meta name="twitter:image" content="https://www.hamnavaa.com/assets/img/og-image.png?v=3d">
-<link rel="stylesheet" href="../assets/css/site.css?v=fca55443">
+<link rel="stylesheet" href="../assets/css/site.css?v=2a9fa3c0">
 <noscript><style>.reveal{opacity:1 !important; transform:none !important;} .stagger > *{opacity:1 !important;} .page{display:block !important;}</style></noscript>
 <script>window.PAGE_I18N={title:{fa:"پرداخت آنلاین همنوا | تسویه امن جلسات مشاوره",en:"Payment | Hamnavaa Online Psychology Counseling"},desc:{fa:"پرداخت آنلاین جلسات مشاوره همنوا: کارت بانکی، پی‌پال، حواله بانکی و تتر. پرداخت روی صفحه امن درگاه انجام می‌شود و هیچ اطلاعات کارتی در سایت همنوا وارد نمی‌شود.",en:"Pay for your Hamnavaa counseling sessions: card, PayPal, bank transfer or USDT. Payment happens on the provider's secure page."}};</script>
 
@@ -48,17 +48,17 @@
 window.PAY_LINKS = {
 
   packages: [
-    { id:'single',    usd:'28.70', sessions:1, popular:false,
+    { id:'single',    usd:'26.90', incl:'28.70', sessions:1, popular:false,
       fa:'تک جلسه',                    en:'Single session' },
-    { id:'pack3',     usd:'75.00', sessions:3, popular:true,
+    { id:'pack3',     usd:'71.70', incl:'75.00', sessions:3, popular:true,
       fa:'بستهٔ ۳ جلسه',                en:'3-session package' },
-    { id:'pack5',     usd:'115.50', sessions:5, popular:false,
+    { id:'pack5',     usd:'109.50', incl:'115.50', sessions:5, popular:false,
       fa:'بستهٔ ۵ جلسه',                en:'5-session package' },
-    { id:'stu1',      usd:'21.50', sessions:1, student:true,
+    { id:'stu1',      usd:'19.99', incl:'21.50', sessions:1, student:true,
       fa:'تک‌جلسهٔ دانشجویی',            en:'Student single session' },
-    { id:'stu3',      usd:'58.50', sessions:3, student:true,
+    { id:'stu3',      usd:'54.99', incl:'58.50', sessions:3, student:true,
       fa:'بستهٔ ۳ جلسهٔ دانشجویی',       en:'Student 3-session package' },
-    { id:'psy1',      usd:'42.50', sessions:1,
+    { id:'psy1',      usd:'40.00', incl:'42.50', sessions:1,
       fa:'جلسهٔ روان‌پزشک',               en:'Psychiatrist session' },
     { id:'custom',    custom:true,
       fa:'مبلغ دلخواه',                 en:'Custom amount' }
@@ -297,8 +297,8 @@ window.PAY_LINKS = {
 <span data-i18n="en" lang="en">Online payment</span></div>
         <h1 class="page-title"><span data-i18n="fa" lang="fa">پرداخت جلسات</span>
 <span data-i18n="en" lang="en">Pay for your sessions</span></h1>
-        <p><span data-i18n="fa" lang="fa">بسته و روش پرداخت را انتخاب کنید. پرداخت روی صفحهٔ امن خودِ درگاه انجام می‌شود. همهٔ مبالغ با احتساب مالیات بر ارزش افزوده (VAT) است.</span>
-<span data-i18n="en" lang="en">Choose a package and a payment method. Payment happens on the provider's own secure page. All prices include VAT.</span></p>
+        <p><span data-i18n="fa" lang="fa">بسته و روش پرداخت را انتخاب کنید. پرداخت روی صفحهٔ امن خودِ درگاه انجام می‌شود. قیمت بسته‌ها بدون احتساب مالیات بر ارزش افزوده (VAT) است؛ مبلغ قابل پرداخت با احتساب VAT زیر هر بسته نوشته شده است.</span>
+<span data-i18n="en" lang="en">Choose a package and a payment method. Payment happens on the provider's own secure page. Package prices exclude VAT; the amount to pay including VAT is shown under each package.</span></p>
         <ul class="paytrust">
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><span data-i18n="fa" lang="fa">پرداخت روی صفحهٔ امن خودِ درگاه</span><span data-i18n="en" lang="en">Paid on the provider's secure page</span></li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><span data-i18n="fa" lang="fa">تأیید فوری با پی‌پال و کارت</span><span data-i18n="en" lang="en">Instant with PayPal and cards</span></li>
@@ -341,8 +341,8 @@ window.PAY_LINKS = {
                  aria-label="روش پرداخت / Payment method"></div>
           </div>
 
-          <p class="paypick__fine paypick__vat" style="margin:0;padding:13px 18px;border-radius:14px;background:rgba(183,138,70,.12);border:1px dashed rgba(183,138,70,.55);text-align:center;font-weight:700;color:#163932"><span data-i18n="fa" lang="fa">مالیات بر ارزش افزوده (VAT) در مبلغ همهٔ بسته‌ها و برای همهٔ روش‌های پرداخت لحاظ شده است؛ همین مبلغ را پرداخت کنید.</span>
-<span data-i18n="en" lang="en">VAT is already included in every package price and for all payment options; pay exactly the amount shown.</span></p>
+          <p class="paypick__fine paypick__vat" style="margin:0;padding:13px 18px;border-radius:14px;background:rgba(183,138,70,.12);border:1px dashed rgba(183,138,70,.55);text-align:center;font-weight:700;color:#163932"><span data-i18n="fa" lang="fa">مبلغ قابل پرداخت همان «با احتساب VAT» است که زیر هر بسته نوشته شده؛ برای همهٔ روش‌های پرداخت همین مبلغ را پرداخت کنید.</span>
+<span data-i18n="en" lang="en">Pay the amount shown as "With VAT" under each package, for every payment method.</span></p>
 
           <div class="paypick__out" id="payOut" aria-live="polite"></div>
 
@@ -693,7 +693,7 @@ html[dir="ltr"] .paypick__go.btn::after{content:"\2192"}
     var btn = document.createElement('button'); btn.type = 'button'; btn.className = 'amtcopy';
     var label = function (done) { btn.innerHTML = ICON + '<span>' + (done ? (en() ? 'Copied' : 'کپی شد') : (en() ? 'Copy amount' : 'کپی مبلغ')) + '</span>'; btn.classList.toggle('is-done', !!done); };
     label(false);
-    btn.addEventListener('click', function () { copy(pkg.usd, function () { label(true); setTimeout(function () { label(false); }, 1800); }); });
+    btn.addEventListener('click', function () { copy(pkg.incl || pkg.usd, function () { label(true); setTimeout(function () { label(false); }, 1800); }); });
     sum.insertBefore(btn, sum.querySelector(':scope > span:not(.paypick__sum-sep)'));
   }
   function fallback() {
@@ -710,7 +710,7 @@ html[dir="ltr"] .paypick__go.btn::after{content:"\2192"}
 })();
 </script>
 <script src="../assets/js/vendor/gsap.min.js?v=1" defer></script>
-<script src="../assets/js/site.js?v=88aa6e08" defer></script>
+<script src="../assets/js/site.js?v=3e548720" defer></script>
 <script src="../assets/js/track.js?v=05974830" defer></script>
 </body>
 </html>

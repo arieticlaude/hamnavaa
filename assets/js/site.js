@@ -5448,8 +5448,12 @@
     const faNum = s => String(s).replace(/[0-9]/g, d => '۰۱۲۳۴۵۶۷۸۹'[+d]);
     const usd = v => isEn() ? ('$' + v)
                             : (faNum(String(v).replace('.', '٫')) + ' دلار');
-    // every price on the payment page is quoted with VAT included
-    const vat = () => isEn() ? 'incl. VAT' : 'با احتساب VAT';
+    // every price on the payment page is quoted without VAT
+    const vat = () => isEn() ? 'excl. VAT' : 'بدون احتساب VAT';
+    // what the client actually pays: the package price plus VAT
+    const payable = pkg => pkg.incl || pkg.usd;
+    const vatLine = pkg => isEn() ? ('With VAT: ' + usd(pkg.incl || pkg.usd) + ' — pay this amount')
+                                  : ('با احتساب VAT: ' + usd(pkg.incl || pkg.usd) + ' — این مبلغ را واریز کنید');
 
     const pkgById = id => CFG.packages.find(p => p.id === id) || null;
 
@@ -5521,10 +5525,10 @@
     function waLink(pkg, method){
       const line = isEn()
         ? ('Hello. I would like to pay for: ' + pick(pkg, '') +
-           (pkg.custom ? '' : ' (' + pkg.usd + ' USD, incl. VAT)') +
+           (pkg.custom ? '' : ' (' + payable(pkg) + ' USD, incl. VAT)') +
            '. Please send me the account details.')
         : ('سلام. می‌خواهم هزینهٔ «' + pick(pkg, '') + '»' +
-           (pkg.custom ? '' : ' (' + usd(pkg.usd) + '، با احتساب VAT)') +
+           (pkg.custom ? '' : ' (' + usd(payable(pkg)) + '، با احتساب VAT)') +
            ' را پرداخت کنم. لطفاً شمارهٔ حساب را بفرستید.');
       return WA + '?text=' + encodeURIComponent(line);
     }
@@ -5583,7 +5587,8 @@
           tag +
           '<span class="paypick__opt-name">' + name + '</span>' +
           '<span class="paypick__opt-' + (p.custom ? 'note' : 'price') + '">' + price + '</span>' +
-          (p.custom ? '' : '<span class="paypick__opt-note">' + noteVat + '</span>'));
+          (p.custom ? '' : '<span class="paypick__opt-note">' + noteVat + '</span>' +
+             '<span class="paypick__opt-note" style="font-weight:700;color:#163932">' + vatLine(p) + '</span>'));
         b.addEventListener('click', () => { pkgId = p.id; render(); });
         pkgBox.appendChild(b);
       });
@@ -5650,6 +5655,7 @@
           '<b>' + pick(pkg, '') + '</b>' +
           (price ? '<span class="paypick__sum-sep">•</span><b>' + price + '</b> <span>(' + vat() + ')</span>' : '') +
           '<span class="paypick__sum-sep">•</span><span>' + pick(m, '') + '</span>' +
+          (pkg.custom ? '' : '<span class="paypick__vatline" style="flex-basis:100%;font-weight:700;color:#163932">' + vatLine(pkg) + '</span>') +
         '</p>';
 
       if (!tgt){
@@ -5688,7 +5694,7 @@
         // up as "مبلغ مبلغی که…"
         const amount = pkg.custom
           ? (isEn() ? 'the agreed amount' : 'مبلغی که هماهنگ شده')
-          : (isEn() ? usd(pkg.usd) + ' (incl. VAT)' : 'مبلغ ' + usd(pkg.usd) + ' (با احتساب VAT)');
+          : (isEn() ? usd(payable(pkg)) + ' (incl. VAT)' : 'مبلغ ' + usd(payable(pkg)) + ' (با احتساب VAT)');
         // euro only makes sense where euro is actually an option
         const alt = (methodId === 'bank' && !pkg.custom)
           ? (isEn() ? ', or the equivalent in euros' : ' یا معادلش به یورو') : '';
@@ -5713,7 +5719,7 @@
       if (tgt.kind === 'address'){
         const amount = pkg.custom
           ? (isEn() ? 'the amount you agreed with us' : 'مبلغی که با ما هماهنگ کرده‌اید')
-          : (isEn() ? usd(pkg.usd) + ' (incl. VAT)' : 'مبلغ ' + usd(pkg.usd) + ' (با احتساب VAT)');
+          : (isEn() ? usd(payable(pkg)) + ' (incl. VAT)' : 'مبلغ ' + usd(payable(pkg)) + ' (با احتساب VAT)');
         outBox.innerHTML = summary +
           '<div class="paypick__addr"><code>' + tgt.value + '</code>' +
             '<button type="button" class="btn btn--ghost paypick__copy" data-copy>' +

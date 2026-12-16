@@ -1270,7 +1270,7 @@
   function normNum(s) {
     var t = String(s || '').replace(/[۰-۹]/g, function (c) { return c.charCodeAt(0) - 1776; }).replace(/[٠-٩]/g, function (c) { return c.charCodeAt(0) - 1632; })
       .replace(/[٬\s]/g, '').replace(/٫/g, '.');
-    // «26,90» یعنی ۲۸٫۷۰ (ویرگول اعشار)؛ ولی «1,500» و «4,500,000» جداکنندهٔ هزارگان‌اند
+    // «26,90» یعنی ۲۶٫۹۰ (ویرگول اعشار)؛ ولی «1,500» و «4,500,000» جداکنندهٔ هزارگان‌اند
     if (t.indexOf('.') < 0 && /,\d{1,2}$/.test(t)) t = t.replace(/,(\d{1,2})$/, '.$1');
     return t.replace(/,/g, '');
   }
@@ -1930,14 +1930,14 @@
     curSel.addEventListener('change', function (ev) { f.currency = ev.target.value; if (typeof amtUi === 'function') amtUi(); });
     catSel.addEventListener('change', function (ev) { f.category = ev.target.value; });
     fillCur(); fillCat();
-    var amt = h('input', { class: 'input', dir: 'ltr', inputmode: 'decimal', value: f.amount, placeholder: 'مثلاً 28.70', required: true, 'aria-label': 'مبلغ' });
+    var amt = h('input', { class: 'input', dir: 'ltr', inputmode: 'decimal', value: f.amount, placeholder: 'مثلاً 26.90', required: true, 'aria-label': 'مبلغ' });
     amt.addEventListener('input', function () { f.amount = amt.value; var v = parseFloat(normNum(amt.value)); msg.textContent = isFinite(v) && v > 0 ? 'مبلغ: ' + money(v) + ' ' + (f.currency === 'IRT' ? 'تومان' : f.currency) : ''; });
     var amtLbl = h('label', { text: 'مبلغ' }), presetBox = h('div', { class: 'presets', role: 'group', 'aria-label': 'مبلغ‌های آماده' });
-    var PRESETS = [['28.70', 'تک‌جلسه', 'session'], ['75.00', 'پکیج ۳ جلسه', 'package'], ['115.50', 'پکیج ۵ جلسه', 'package'], ['21.50', 'دانشجو', 'session'], ['58.50', 'دانشجو ۳ جلسه', 'package'], ['42.50', 'روان‌پزشک', 'session']];
+    var PRESETS = [['26.90', 'تک‌جلسه', 'session'], ['71.70', 'پکیج ۳ جلسه', 'package'], ['109.50', 'پکیج ۵ جلسه', 'package'], ['19.99', 'دانشجو', 'session'], ['54.99', 'دانشجو ۳ جلسه', 'package'], ['40.00', 'روان‌پزشک', 'session']];
     function amtUi() {
       var irr = f.account === 'irr';
       amtLbl.textContent = irr ? 'مبلغ (به تومان)' : 'مبلغ (' + f.currency + ')';
-      amt.placeholder = irr ? 'مثلاً 4,500,000 (تومان، نه ریال)' : 'مثلاً 28.70';
+      amt.placeholder = irr ? 'مثلاً 4,500,000 (تومان، نه ریال)' : 'مثلاً 26.90';
       presetBox.textContent = ''; presetBox.hidden = irr || f.direction !== 'in';
       if (presetBox.hidden) return;
       presetBox.appendChild(h('span', { class: 'presets__t', text: 'مبلغ آماده:' }));
