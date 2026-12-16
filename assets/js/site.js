@@ -5448,8 +5448,8 @@
     const faNum = s => String(s).replace(/[0-9]/g, d => '۰۱۲۳۴۵۶۷۸۹'[+d]);
     const usd = v => isEn() ? ('$' + v)
                             : (faNum(String(v).replace('.', '٫')) + ' دلار');
-    // every price on the payment page is quoted without VAT
-    const vat = () => isEn() ? 'excl. VAT' : 'بدون احتساب VAT';
+    // every price on the payment page is quoted with VAT included
+    const vat = () => isEn() ? 'incl. VAT' : 'با احتساب VAT';
 
     const pkgById = id => CFG.packages.find(p => p.id === id) || null;
 
@@ -5521,10 +5521,10 @@
     function waLink(pkg, method){
       const line = isEn()
         ? ('Hello. I would like to pay for: ' + pick(pkg, '') +
-           (pkg.custom ? '' : ' (' + pkg.usd + ' USD, excl. VAT)') +
+           (pkg.custom ? '' : ' (' + pkg.usd + ' USD, incl. VAT)') +
            '. Please send me the account details.')
         : ('سلام. می‌خواهم هزینهٔ «' + pick(pkg, '') + '»' +
-           (pkg.custom ? '' : ' (' + usd(pkg.usd) + '، بدون احتساب VAT)') +
+           (pkg.custom ? '' : ' (' + usd(pkg.usd) + '، با احتساب VAT)') +
            ' را پرداخت کنم. لطفاً شمارهٔ حساب را بفرستید.');
       return WA + '?text=' + encodeURIComponent(line);
     }
@@ -5688,7 +5688,7 @@
         // up as "مبلغ مبلغی که…"
         const amount = pkg.custom
           ? (isEn() ? 'the agreed amount' : 'مبلغی که هماهنگ شده')
-          : (isEn() ? usd(pkg.usd) + ' (excl. VAT)' : 'مبلغ ' + usd(pkg.usd) + ' (بدون احتساب VAT)');
+          : (isEn() ? usd(pkg.usd) + ' (incl. VAT)' : 'مبلغ ' + usd(pkg.usd) + ' (با احتساب VAT)');
         // euro only makes sense where euro is actually an option
         const alt = (methodId === 'bank' && !pkg.custom)
           ? (isEn() ? ', or the equivalent in euros' : ' یا معادلش به یورو') : '';
@@ -5713,7 +5713,7 @@
       if (tgt.kind === 'address'){
         const amount = pkg.custom
           ? (isEn() ? 'the amount you agreed with us' : 'مبلغی که با ما هماهنگ کرده‌اید')
-          : (isEn() ? usd(pkg.usd) + ' (excl. VAT)' : 'مبلغ ' + usd(pkg.usd) + ' (بدون احتساب VAT)');
+          : (isEn() ? usd(pkg.usd) + ' (incl. VAT)' : 'مبلغ ' + usd(pkg.usd) + ' (با احتساب VAT)');
         outBox.innerHTML = summary +
           '<div class="paypick__addr"><code>' + tgt.value + '</code>' +
             '<button type="button" class="btn btn--ghost paypick__copy" data-copy>' +
