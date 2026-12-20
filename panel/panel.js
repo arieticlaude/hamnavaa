@@ -54,6 +54,7 @@
     plus: '<circle cx="12" cy="12" r="10"/><path d="M12 8v8M8 12h8"/>',
     users: '<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/>',
     activity: '<path d="M22 12h-4l-3 9L9 3l-3 9H2"/>',
+    phone: '<path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/>',
     user: '<path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>',
     logout: '<path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/>',
     key: '<circle cx="8" cy="15" r="4"/><path d="M10.8 12.2 21 2M16 7l3 3M14 9l2 2"/>',
@@ -2055,14 +2056,17 @@
 
   function vStaff() {
     var open = (S.data.board && S.data.board.events.length) || 0;
-    var tabList = [['board', 'اتاق‌های باز'], ['sessions', 'جلسه‌ها'], ['new', 'جلسهٔ جدید'], ['people', 'مشاورها'], ['acc', 'حسابداری'], ['monitor', 'پایش']];
+    var tabList = [['board', 'اتاق‌های باز'], ['sessions', 'جلسه‌ها'], ['new', 'جلسهٔ جدید'], ['people', 'مشاورها'], ['leads', 'مراجعان تست'], ['acc', 'حسابداری'], ['monitor', 'پایش']];
+    if (!S.leads) { S.leads = { rows: null, filter: 'new', q: '', loading: false, err: null }; loadLeads(); }
+    var newLeads = ((S.leads && S.leads.rows) || []).filter(function (r) { return r.status === 'new'; }).length;
     if (S.profile.takes_sessions) tabList.push(['mine', 'جلسه‌های من']);
     var tabs = h('div', { class: 'tabs', role: 'tablist' }, tabList.map(function (t) {
-      return h('button', { class: 'tab', role: 'tab', 'aria-selected': S.tab === t[0] ? 'true' : 'false', onclick: function () { S.tab = t[0]; if (t[0] !== 'new') S.booked = null; if (t[0] === 'mine') loadCounselor(); if (t[0] === 'monitor') loadMonitor(); if (t[0] === 'acc') { if (S.acc) S.acc.sess = null; loadLedger(); } render(); if (t[0] === 'new' || t[0] === 'people' || t[0] === 'sessions') refreshProfiles(); } },
-        ico({ board: 'video', sessions: 'calendar', 'new': 'plus', people: 'users', acc: 'wallet', monitor: 'activity', mine: 'user' }[t[0]] || 'calendar'),
-        h('span', { text: t[1] }), t[0] === 'board' ? h('span', { class: 'badge', id: 'boardBadge', text: open ? n(open) : '' }) : null);
+      return h('button', { class: 'tab', role: 'tab', 'aria-selected': S.tab === t[0] ? 'true' : 'false', onclick: function () { S.tab = t[0]; if (t[0] !== 'new') S.booked = null; if (t[0] === 'mine') loadCounselor(); if (t[0] === 'monitor') loadMonitor(); if (t[0] === 'leads') loadLeads(); if (t[0] === 'acc') { if (S.acc) S.acc.sess = null; loadLedger(); } render(); if (t[0] === 'new' || t[0] === 'people' || t[0] === 'sessions') refreshProfiles(); } },
+        ico({ board: 'video', sessions: 'calendar', 'new': 'plus', people: 'users', acc: 'wallet', monitor: 'activity', leads: 'phone', mine: 'user' }[t[0]] || 'calendar'),
+        h('span', { text: t[1] }), t[0] === 'board' ? h('span', { class: 'badge', id: 'boardBadge', text: open ? n(open) : '' }) : null,
+        t[0] === 'leads' && newLeads ? h('span', { class: 'badge', text: n(newLeads) }) : null);
     }));
-    var body = S.tab === 'board' ? tBoard() : S.tab === 'new' ? tNew() : S.tab === 'people' ? tPeople() : S.tab === 'mine' ? h('div', null, counselorBody()) : S.tab === 'monitor' ? tMonitor() : S.tab === 'acc' ? tAccounting() : tSessions();
+    var body = S.tab === 'board' ? tBoard() : S.tab === 'new' ? tNew() : S.tab === 'people' ? tPeople() : S.tab === 'mine' ? h('div', null, counselorBody()) : S.tab === 'monitor' ? tMonitor() : S.tab === 'leads' ? tLeads() : S.tab === 'acc' ? tAccounting() : tSessions();
     shell([tabs, body]);
     // روی گوشی نوار تب‌ها افقی اسکرول می‌شود؛ تب انتخاب‌شده باید دیده شود
     setTimeout(function () {
@@ -2641,11 +2645,12 @@
   /* ───────────── پایش: نمای کلی، ورودها، گزارش فعالیت (فقط مدیر و منشی) ───────────── */
   var ACTIONS = {
     session_created: 'جلسهٔ جدید', session_moved: 'جابه‌جایی جلسه', session_status: 'وضعیت جلسه', session_reassigned: 'انتقال جلسه', session_deleted: 'حذف جلسه',
-    room_opened: 'باز شدن اتاق', signin: 'ورود به پنل', profile_created: 'پروفایل تازه', profile_changed: 'تغییر افراد', profile_deleted: 'حذف پروفایل', push_enabled: 'اعلان گوشی', account_linked: 'اتصال حساب'
+    room_opened: 'باز شدن اتاق', signin: 'ورود به پنل', profile_created: 'پروفایل تازه', profile_changed: 'تغییر افراد', profile_deleted: 'حذف پروفایل', push_enabled: 'اعلان گوشی', account_linked: 'اتصال حساب',
+    lead_update: 'پیگیری مراجع تست', lead_delete: 'حذف مراجع تست'
   };
-  var ACTION_GROUPS = { '': 'همه', sessions: 'جلسه‌ها', rooms: 'اتاق‌ها', people: 'افراد و حساب‌ها', push: 'اعلان‌ها', accounting: 'حسابداری' };
+  var ACTION_GROUPS = { '': 'همه', sessions: 'جلسه‌ها', rooms: 'اتاق‌ها', people: 'افراد و حساب‌ها', push: 'اعلان‌ها', accounting: 'حسابداری', leads: 'مراجعان تست' };
   var GROUP_OF = { session_created: 'sessions', session_moved: 'sessions', session_status: 'sessions', session_reassigned: 'sessions', session_deleted: 'sessions',
-    room_opened: 'rooms', signin: 'people', profile_created: 'people', profile_changed: 'people', profile_deleted: 'people', account_linked: 'people', push_enabled: 'push', ledger_added: 'accounting', ledger_changed: 'accounting', ledger_deleted: 'accounting', ledger_file_added: 'accounting', ledger_file_deleted: 'accounting', ledger_sessions_added: 'accounting' };
+    room_opened: 'rooms', signin: 'people', profile_created: 'people', profile_changed: 'people', profile_deleted: 'people', account_linked: 'people', push_enabled: 'push', lead_update: 'leads', lead_delete: 'leads', ledger_added: 'accounting', ledger_changed: 'accounting', ledger_deleted: 'accounting', ledger_file_added: 'accounting', ledger_file_deleted: 'accounting', ledger_sessions_added: 'accounting' };
   var SIGN_LABEL = { login: 'ورود', logout: 'خروج', user_signedup: 'ثبت‌نام', user_invited: 'دعوت', user_recovery_requested: 'درخواست بازیابی رمز', user_confirmation_requested: 'ایمیل تأیید' };
   var ROLE_FA = { counselor: 'مشاور', secretary: 'منشی', admin: 'مدیر' };
 
@@ -2665,6 +2670,110 @@
       a.href = URL.createObjectURL(new Blob(['\ufeff' + body], { type: 'text/csv;charset=utf-8' }));
       a.download = name; document.body.appendChild(a); a.click(); a.remove();
     } catch (e) { flash('err', 'ساخت فایل انجام نشد.'); render(); }
+  }
+
+
+  /* ───────────── مراجعان تست: کسانی که قبل از دیدن نتیجهٔ تست رایگان سایت مشخصاتشان را وارد کرده‌اند (migration-22) ───────────── */
+  var TEST_FA = { phq9: 'افسردگی (PHQ-9)', rses: 'عزت‌نفس', dass21: 'افسردگی، اضطراب و استرس', panas: 'عاطفهٔ مثبت و منفی', asrs: 'بیش‌فعالی و کم‌توجهی بزرگسالان', bigfive: 'پنج عامل بزرگ شخصیت',
+    mbti16: '۱۶ تیپ شخصیتی', enneagram: 'انیاگرام', disc: 'سبک رفتاری DISC', schema: 'طرحواره‌ها', attach: 'سبک دلبستگی', ocd: 'وسواس' };
+  var LEAD_ST = { 'new': 'جدید', contacted: 'تماس گرفته شد', done: 'انجام شد', ignored: 'نادیده' };
+
+  function loadLeads() {
+    var L = S.leads = S.leads || { rows: null, filter: 'new', q: '', loading: false, err: null };
+    L.loading = true; L.err = null;
+    sb.rpc('staff_test_leads', { p_limit: 2000 }).then(function (r) {
+      L.loading = false;
+      if (r.error) L.err = r.error; else L.rows = r.data || [];
+      if (S.view === 'staff') render();
+    });
+  }
+  function leadWa(phone) {
+    var d = String(phone || '').replace(/[^0-9]/g, '');
+    if (String(phone).charAt(0) !== '+' && /^09\d{9}$/.test(d)) d = '98' + d.slice(1);
+    return d;
+  }
+  function leadLocalTime(tz) {
+    if (!tz) return '';
+    try { return new Date().toLocaleTimeString('fa-IR', { timeZone: tz, hour: '2-digit', minute: '2-digit' }); } catch (e) { return ''; }
+  }
+  function leadCard(L, r) {
+    var note = h('textarea', { class: 'input', rows: '2', maxlength: '1000', placeholder: 'یادداشت پیگیری (مثلاً ساعت تماس، نتیجه)…', 'aria-label': 'یادداشت' });
+    note.value = r.note || '';
+    var st = h('select', { class: 'select', 'aria-label': 'وضعیت پیگیری' }, Object.keys(LEAD_ST).map(function (k) { return h('option', { value: k, selected: k === r.status ? true : null, text: LEAD_ST[k] }); }));
+    var save = h('button', { class: 'btn btn--small', type: 'button', text: 'ذخیره', onclick: function () {
+      save.disabled = true;
+      sb.rpc('staff_update_lead', { p_id: r.id, p_status: st.value, p_note: note.value }).then(function (x) {
+        if (x.error) { flash('err', explain(x.error)); render(); return; }
+        flash('ok', 'ذخیره شد.'); loadLeads();
+      });
+    } });
+    var wa = leadWa(r.phone), lt = leadLocalTime(r.tz);
+    var who = [r.handled_by ? ('آخرین پیگیری: ' + nameOf(r.handled_by)) : '', r.handled_at ? ago(r.handled_at) : ''].filter(Boolean).join(' · ');
+    return h('div', { class: 'lead lead--' + r.status },
+      h('div', { class: 'lead__top' },
+        h('b', { class: 'lead__name', text: r.first_name + ' ' + r.last_name }),
+        h('span', { class: 'lead__st lead__st--' + r.status, text: LEAD_ST[r.status] || r.status })),
+      h('div', { class: 'lead__meta' },
+        h('span', null, ico('phone'), ltr(r.phone)),
+        h('span', { text: r.city }),
+        h('span', { text: 'تست: ' + (TEST_FA[r.test_id] || r.test_id || '—') }),
+        lt ? h('span', { class: 'lead__time', title: 'ساعت محلی مراجع (از منطقهٔ زمانی مرورگرش)', text: 'ساعت آنجا: ' + lt }) : null),
+      h('div', { class: 'lead__when' }, stamp(r.at), ' · ' + ago(r.at)),
+      h('div', { class: 'lead__acts' },
+        h('a', { class: 'btn btn--small', href: 'https://wa.me/' + wa, target: '_blank', rel: 'noopener noreferrer', text: 'واتساپ' }),
+        h('a', { class: 'btn btn--small btn--ghost', href: 'tel:' + r.phone, text: 'تماس' }),
+        h('button', { class: 'btn btn--small btn--ghost', type: 'button', text: 'کپی شماره', onclick: function (e) {
+          var b = e.currentTarget;
+          try { navigator.clipboard.writeText(r.phone).then(function () { b.textContent = 'کپی شد ✓'; setTimeout(function () { b.textContent = 'کپی شماره'; }, 1500); }); } catch (x) { /* مهم نیست */ }
+        } })),
+      h('div', { class: 'lead__edit' }, st, note, save),
+      who ? h('p', { class: 'hint', text: who }) : null,
+      S.profile.role === 'admin' ? h('button', { class: 'btn btn--small btn--danger lead__del', type: 'button', text: 'حذف این ردیف', onclick: function () {
+        if (!window.confirm('این ردیف برای همیشه حذف شود؟ (مثلاً وقتی خودِ فرد حذف اطلاعاتش را خواسته). بازگشت ندارد.')) return;
+        sb.rpc('staff_delete_lead', { p_id: r.id }).then(function (x) { if (x.error) { flash('err', explain(x.error)); render(); } else { flash('ok', 'حذف شد.'); loadLeads(); } });
+      } }) : null);
+  }
+  function leadRows(L) {
+    var rows = L.rows || [], q = (L.q || '').replace(/\s+/g, '').toLowerCase();
+    return rows.filter(function (r) {
+      if (L.filter !== 'all' && r.status !== L.filter) return false;
+      if (!q) return true;
+      return (r.first_name + r.last_name + r.phone + r.city).replace(/\s+/g, '').toLowerCase().indexOf(q) >= 0;
+    });
+  }
+  function leadsCsv(L) {
+    var out = [['تاریخ', 'ساعت', 'نام', 'نام خانوادگی', 'شماره', 'محل زندگی', 'تست', 'وضعیت', 'یادداشت']];
+    leadRows(L).forEach(function (r) { out.push([dayJ(r.at), timeOf(r.at), r.first_name, r.last_name, r.phone, r.city, TEST_FA[r.test_id] || r.test_id, LEAD_ST[r.status] || r.status, r.note]); });
+    csvDownload('hamnavaa-test-leads-' + tehranDateInput(0) + '.csv', out);
+  }
+  function tLeads() {
+    var L = S.leads = S.leads || { rows: null, filter: 'new', q: '', loading: false, err: null };
+    var rows = L.rows || [];
+    var cnt = function (k) { return k === 'all' ? rows.length : rows.filter(function (r) { return r.status === k; }).length; };
+    var filters = [['new', 'جدید'], ['contacted', 'تماس گرفته شد'], ['done', 'انجام شد'], ['ignored', 'نادیده'], ['all', 'همه']];
+    var listBox = h('div', { class: 'leads__list' });
+    var fill = function () {
+      listBox.textContent = '';
+      var vis = leadRows(L);
+      if (!vis.length) listBox.appendChild(h('p', { class: 'empty', text: rows.length ? 'موردی با این فیلتر نیست.' : 'هنوز کسی تست رایگان را کامل نکرده است.' }));
+      else vis.slice(0, 300).forEach(function (r) { listBox.appendChild(leadCard(L, r)); });
+      if (vis.length > 300) listBox.appendChild(h('p', { class: 'hint', text: 'فقط ۳۰۰ مورد اول نشان داده شد؛ با جست‌وجو یا خروجی CSV بقیه را ببینید.' }));
+    };
+    var search = h('input', { class: 'input', type: 'search', placeholder: 'جست‌وجو: نام، شماره یا شهر', 'aria-label': 'جست‌وجو', value: L.q || '', oninput: function (e) { L.q = e.target.value; fill(); } });
+    var bar = h('div', { class: 'subtabs', role: 'tablist' }, filters.map(function (f) {
+      return h('button', { class: 'subtab', type: 'button', role: 'tab', 'aria-selected': L.filter === f[0] ? 'true' : 'false', onclick: function () { L.filter = f[0]; render(); } }, f[1] + ' (' + n(cnt(f[0])) + ')');
+    }));
+    var body;
+    if (L.err) body = h('p', { class: 'flash flash--err', text: /does not exist|Could not find|function/i.test(L.err.message || '') ? 'این بخش هنوز در پایگاه‌داده نصب نشده است (migration-22).' : explain(L.err) });
+    else if (L.loading && L.rows === null) body = h('p', { class: 'empty', text: 'در حال بارگذاری…' });
+    else { fill(); body = listBox; }
+    return h('section', { class: 'card leads' },
+      h('h2', { text: 'مراجعان تست' }),
+      h('p', { class: 'hint', text: 'کسانی که تست رایگان سایت را تا آخر جواب داده و برای دیدن نتیجه مشخصاتشان را نوشته‌اند. پاسخ و نتیجهٔ تست ذخیره نمی‌شود. شماره‌ها فقط برای تماس و پیش‌مشاوره‌اند؛ لطفاً جای دیگری کپی یا منتشر نکنید.' }),
+      h('div', { class: 'leads__bar' }, bar,
+        h('button', { class: 'btn btn--small', type: 'button', text: 'تازه‌سازی', onclick: function () { loadLeads(); render(); } }),
+        h('button', { class: 'btn btn--small btn--ghost', type: 'button', text: 'خروجی CSV', onclick: function () { leadsCsv(L); } })),
+      search, body);
   }
 
   function loadMonitor() {

@@ -3893,7 +3893,7 @@
       }
     ];
 
-    let currentTest = null, qIndex = -1, answers = [];
+    let currentTest = null, qIndex = -1, answers = [], leadDone = false;
 
     function scoredValueWith(test, i, reverseList){
       const raw = answers[i];
@@ -4004,8 +4004,8 @@
           <span class="test-intro__icon">${artHtml(test, 'test-intro__art')}</span>
           <h3>${test.name} <span class="test-card__abbr">(${test.subtitle})</span></h3>
           <p>${test.about || test.short}</p>
-          <div class="test-intro__chips"><span>${test.questions.length.toLocaleString('fa-IR')} سؤال</span><span>${test.duration}</span><span>کاملاً خصوصی</span></div>
-          <div class="test-intro__note">این تست ${test.questions.length} سؤال دارد و ${test.duration} زمان می‌برد. پاسخ‌های شما کاملاً خصوصی می‌مانند؛ فقط با انتخاب خودتان و در انتها می‌توانید نتیجه را برای ما در واتساپ ارسال کنید.</div>
+          <div class="test-intro__chips"><span>${test.questions.length.toLocaleString('fa-IR')} سؤال</span><span>${test.duration}</span><span>پاسخ‌ها ذخیره نمی‌شوند</span></div>
+          <div class="test-intro__note">این تست ${test.questions.length} سؤال دارد و ${test.duration} زمان می‌برد. پاسخ‌ها و نتیجهٔ شما ذخیره نمی‌شوند. پیش از نمایش نتیجه، نام و شمارهٔ تماس شما را می‌گیریم تا همکاران هم‌نوا بتوانند برای راهنمایی و پیش‌مشاورهٔ رایگان با شما در تماس باشند. اگر خواستید، در انتها می‌توانید نتیجه را در واتساپ برای ما بفرستید.</div>
           <button type="button" class="btn btn--primary" id="testStartBtn">شروع تست<svg class="btn__arrow" width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M19 12H5M11 6l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
         </div>`;
     }
@@ -4022,6 +4022,97 @@
         </div>
         <button type="button" class="test-back" id="testBackBtn"${i === 0 ? ' disabled' : ''}>&larr; سؤال قبلی</button>`;
     }
+
+
+    // ---- مشخصات تماس پیش از نمایش نتیجه (migration-22؛ فقط نام، شماره، محل زندگی و نام تست؛ پاسخ‌ها و نتیجه ذخیره نمی‌شوند) ----
+    const LEAD_URL = 'https://bxrwcdonxeirhvpinwpz.supabase.co', LEAD_ALT = 'https://hamnavaa-relay.arieticlaude.workers.dev';
+    const LEAD_KEY = 'sb_publishable_j0TSi0ik_6HZ_EccF01wvg_Nifs-YXT';
+    const LEAD_QUEUE = 'hn_lead_queue', LEAD_SAVED = 'hn_lead_saved';
+    function leadDigits(v){
+      return String(v || '').replace(/[\u06F0-\u06F9]/g, d => d.charCodeAt(0) - 0x06F0).replace(/[\u0660-\u0669]/g, d => d.charCodeAt(0) - 0x0660);
+    }
+    function leadPhone(v){
+      let p = leadDigits(v).replace(/[\s\-().]/g, '');
+      if (p.indexOf('00') === 0) p = '+' + p.slice(2);
+      return /^\+?[0-9]{7,15}$/.test(p) ? p : '';
+    }
+    // 'ok' = ثبت شد، 'invalid' = سرور پذیرفت ولی اعتبارسنجی نکرد، 'down' = شبکه/سرور در دسترس نبود
+    function leadPost(base, body, ms){
+      return new Promise(resolve => {
+        const ctl = window.AbortController ? new AbortController() : null;
+        const to = setTimeout(() => { if (ctl) ctl.abort(); resolve('down'); }, ms);
+        fetch(base + '/rest/v1/rpc/submit_test_lead', { method:'POST', headers:{ apikey:LEAD_KEY, 'Content-Type':'application/json' }, body, signal: ctl ? ctl.signal : undefined })
+          .then(r => { clearTimeout(to); if (!r.ok) return resolve('down'); return r.json().then(j => resolve(j === true ? 'ok' : 'invalid'), () => resolve('down')); }, () => { clearTimeout(to); resolve('down'); });
+      });
+    }
+    function leadSend(payload){
+      const body = JSON.stringify(payload);
+      return leadPost(LEAD_URL, body, 7000).then(r => r === 'down' ? leadPost(LEAD_ALT, body, 9000) : r);
+    }
+    function leadQueueRead(){ try { return JSON.parse(localStorage.getItem(LEAD_QUEUE) || '[]') || []; } catch (e) { return []; } }
+    function leadQueueWrite(a){ try { if (a.length) localStorage.setItem(LEAD_QUEUE, JSON.stringify(a.slice(-5))); else localStorage.removeItem(LEAD_QUEUE); } catch (e) { /* مهم نیست */ } }
+    function leadFlush(){
+      const q = leadQueueRead();
+      if (!q.length) return;
+      leadQueueWrite([]);
+      const again = [];
+      q.reduce((chain, item) => chain.then(() => leadSend(item).then(r => { if (r === 'down') again.push(item); })), Promise.resolve())
+        .then(() => { if (again.length) leadQueueWrite(again.concat(leadQueueRead())); });
+    }
+    function leadSavedRead(){ try { return JSON.parse(localStorage.getItem(LEAD_SAVED) || '{}') || {}; } catch (e) { return {}; } }
+    const attr = v => String(v || '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+
+    function leadHtml(){
+      const sv = leadSavedRead();
+      return `
+        <div class="test-lead">
+          <span class="test-lead__badge">آخرین قدم</span>
+          <h3>نتیجهٔ شما آماده است</h3>
+          <p class="test-lead__lead">برای دیدن نتیجه، لطفاً مشخصات خود را بنویسید. همکاران هم‌نوا ممکن است برای راهنمایی و پیش‌مشاورهٔ رایگان با شما تماس بگیرند.</p>
+          <form class="test-lead__form" id="testLeadForm" novalidate>
+            <div class="test-lead__row">
+              <label class="test-lead__field"><span>نام</span><input name="first" type="text" autocomplete="given-name" maxlength="60" value="${attr(sv.first)}" required></label>
+              <label class="test-lead__field"><span>نام خانوادگی</span><input name="last" type="text" autocomplete="family-name" maxlength="80" value="${attr(sv.last)}" required></label>
+            </div>
+            <label class="test-lead__field"><span>شمارهٔ تماس (با کد کشور)</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" dir="ltr" maxlength="24" placeholder="+49 151 2345 6789" value="${attr(sv.phone)}" required></label>
+            <label class="test-lead__field"><span>کشور و شهر محل زندگی</span><input name="city" type="text" autocomplete="address-level2" maxlength="100" placeholder="مثلاً آلمان، فرانکفورت" value="${attr(sv.city)}" required></label>
+            <input class="test-lead__hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <label class="test-lead__consent"><input type="checkbox" name="consent"><span>موافقم که هم‌نوا نام و شمارهٔ مرا فقط برای تماس با من (راهنمایی و پیش‌مشاورهٔ رایگان) نگه دارد. پاسخ‌ها و نتیجهٔ تست من ذخیره نمی‌شود و هر وقت بخواهم می‌توانم حذف اطلاعاتم را بخواهم.</span></label>
+            <p class="test-lead__err" id="testLeadErr" role="alert" hidden></p>
+            <button type="submit" class="btn btn--primary test-lead__btn" id="testLeadBtn">دیدن نتیجه</button>
+          </form>
+        </div>`;
+    }
+
+    function wireLead(){
+      const form = document.getElementById('testLeadForm');
+      if (!form) return;
+      const err = document.getElementById('testLeadErr'), btn = document.getElementById('testLeadBtn');
+      const fail = msg => { err.textContent = msg; err.hidden = false; };
+      form.addEventListener('submit', e => {
+        e.preventDefault();
+        err.hidden = true;
+        const f = form.elements;
+        const first = f.first.value.trim().replace(/\s+/g, ' '), last = f.last.value.trim().replace(/\s+/g, ' '), city = f.city.value.trim().replace(/\s+/g, ' ');
+        const phone = leadPhone(f.phone.value);
+        if (f.website.value) { leadDone = true; render(); return; }          // ربات: بی‌صدا رد می‌شود
+        if (!first) return fail('نام را بنویسید.');
+        if (!last) return fail('نام خانوادگی را بنویسید.');
+        if (!phone) return fail('شمارهٔ تماس معتبر نیست. شماره را با کد کشور بنویسید، مثلاً ‎+49 151 2345 6789 یا ‎0912 123 4567.');
+        if (!city) return fail('کشور و شهر محل زندگی را بنویسید.');
+        if (!f.consent.checked) return fail('برای دیدن نتیجه، تیک موافقت را بزنید.');
+        btn.disabled = true; btn.textContent = 'در حال ثبت…';
+        let tz = ''; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (x) { /* مهم نیست */ }
+        const payload = { p_first: first, p_last: last, p_phone: phone, p_city: city, p_test: currentTest.id, p_lang: 'fa', p_tz: tz };
+        leadSend(payload).then(r => {
+          if (r === 'invalid') { btn.disabled = false; btn.textContent = 'دیدن نتیجه'; return fail('اطلاعات وارد‌شده پذیرفته نشد. نام، شماره و شهر را دوباره بررسی کنید.'); }
+          if (r === 'down') leadQueueWrite(leadQueueRead().concat([payload]));   // اینترنت/سرور مشکل داشت: نتیجه را نشان بده و بعداً دوباره بفرست
+          try { localStorage.setItem(LEAD_SAVED, JSON.stringify({ first: first, last: last, phone: phone, city: city })); } catch (x) { /* مهم نیست */ }
+          leadDone = true; render();
+        });
+      });
+    }
+    leadFlush();
 
     function crisisHtml(test, delay){
       const crisisTriggered = test.crisisIndex != null && answers[test.crisisIndex] > 0;
@@ -4361,8 +4452,10 @@
       if (!currentTest) return;
       if (qIndex === -1) content.innerHTML = introHtml(currentTest);
       else if (qIndex < currentTest.questions.length) content.innerHTML = questionHtml(currentTest, qIndex);
+      else if (!leadDone) { content.innerHTML = leadHtml(); }
       else { content.innerHTML = resultsHtml(currentTest); animateResults(); }
       wire();
+      wireLead();
     }
 
     function wire(){
@@ -4433,6 +4526,7 @@
       currentTest = TESTS.find(t => t.id === testId);
       if (!currentTest) return;
       qIndex = -1;
+      leadDone = false;
       answers = new Array(currentTest.questions.length).fill(null);
       render();
       overlay.classList.add('is-open');
