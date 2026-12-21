@@ -4004,8 +4004,8 @@
           <span class="test-intro__icon">${artHtml(test, 'test-intro__art')}</span>
           <h3>${test.name} <span class="test-card__abbr">(${test.subtitle})</span></h3>
           <p>${test.about || test.short}</p>
-          <div class="test-intro__chips"><span>${test.questions.length.toLocaleString('fa-IR')} سؤال</span><span>${test.duration}</span><span>پاسخ‌ها ذخیره نمی‌شوند</span></div>
-          <div class="test-intro__note">این تست ${test.questions.length} سؤال دارد و ${test.duration} زمان می‌برد. پاسخ‌ها و نتیجهٔ شما ذخیره نمی‌شوند. پیش از نمایش نتیجه، نام و شمارهٔ تماس شما را می‌گیریم تا همکاران هم‌نوا بتوانند برای راهنمایی و پیش‌مشاورهٔ رایگان با شما در تماس باشند. اگر خواستید، در انتها می‌توانید نتیجه را در واتساپ برای ما بفرستید.</div>
+          <div class="test-intro__chips"><span>${test.questions.length.toLocaleString('fa-IR')} سؤال</span><span>${test.duration}</span><span>اطلاعات محرمانه می‌ماند</span></div>
+          <div class="test-intro__note">این تست ${test.questions.length} سؤال دارد و ${test.duration} زمان می‌برد. پیش از نمایش نتیجه، نام و شمارهٔ تماس شما را می‌گیریم تا تیم مشاورهٔ هم‌نوا نتیجه را ببیند و اگر لازم بود شما را راهنمایی کند. اطلاعات شما نزد ما محرمانه می‌ماند. اگر خواستید، در انتها می‌توانید نتیجه را در واتساپ برای ما بفرستید.</div>
           <button type="button" class="btn btn--primary" id="testStartBtn">شروع تست<svg class="btn__arrow" width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M19 12H5M11 6l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
         </div>`;
     }
@@ -4024,7 +4024,7 @@
     }
 
 
-    // ---- مشخصات تماس پیش از نمایش نتیجه (migration-22؛ فقط نام، شماره، محل زندگی و نام تست؛ پاسخ‌ها و نتیجه ذخیره نمی‌شوند) ----
+    // ---- مشخصات تماس پیش از نمایش نتیجه (migration-22 و 23؛ نام، شماره، محل زندگی، نام تست و خلاصهٔ نتیجه؛ تک‌تک پاسخ‌ها ذخیره نمی‌شوند) ----
     const LEAD_URL = 'https://bxrwcdonxeirhvpinwpz.supabase.co', LEAD_ALT = 'https://hamnavaa-relay.arieticlaude.workers.dev';
     const LEAD_KEY = 'sb_publishable_j0TSi0ik_6HZ_EccF01wvg_Nifs-YXT';
     const LEAD_QUEUE = 'hn_lead_queue', LEAD_SAVED = 'hn_lead_saved';
@@ -4068,7 +4068,7 @@
         <div class="test-lead">
           <span class="test-lead__badge">آخرین قدم</span>
           <h3>نتیجهٔ شما آماده است</h3>
-          <p class="test-lead__lead">برای دیدن نتیجه، لطفاً مشخصات خود را بنویسید. همکاران هم‌نوا ممکن است برای راهنمایی و پیش‌مشاورهٔ رایگان با شما تماس بگیرند.</p>
+          <p class="test-lead__lead">برای دیدن نتیجه، لطفاً مشخصات خود را بنویسید. تیم مشاورهٔ هم‌نوا نتیجه را بررسی می‌کند تا اگر لازم بود شما را راهنمایی کند.</p>
           <form class="test-lead__form" id="testLeadForm" novalidate>
             <div class="test-lead__row">
               <label class="test-lead__field"><span>نام</span><input name="first" type="text" autocomplete="given-name" maxlength="60" value="${attr(sv.first)}" required></label>
@@ -4077,7 +4077,7 @@
             <label class="test-lead__field"><span>شمارهٔ تماس (با کد کشور)</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" dir="ltr" maxlength="24" placeholder="+49 151 2345 6789" value="${attr(sv.phone)}" required></label>
             <label class="test-lead__field"><span>کشور و شهر محل زندگی</span><input name="city" type="text" autocomplete="address-level2" maxlength="100" placeholder="مثلاً آلمان، فرانکفورت" value="${attr(sv.city)}" required></label>
             <input class="test-lead__hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-            <label class="test-lead__consent"><input type="checkbox" name="consent"><span>موافقم که هم‌نوا نام و شمارهٔ مرا فقط برای تماس با من (راهنمایی و پیش‌مشاورهٔ رایگان) نگه دارد. پاسخ‌ها و نتیجهٔ تست من ذخیره نمی‌شود و هر وقت بخواهم می‌توانم حذف اطلاعاتم را بخواهم.</span></label>
+            <label class="test-lead__consent"><input type="checkbox" name="consent"><span>موافقم که تست انجام شود و هم‌نوا نام، شماره و نتیجهٔ تست مرا برای بررسی تیم مشاوره نگه دارد. هر وقت بخواهم می‌توانم حذف اطلاعاتم را بخواهم.</span></label>
             <p class="test-lead__err" id="testLeadErr" role="alert" hidden></p>
             <button type="submit" class="btn btn--primary test-lead__btn" id="testLeadBtn">دیدن نتیجه</button>
           </form>
@@ -4103,7 +4103,7 @@
         if (!f.consent.checked) return fail('برای دیدن نتیجه، تیک موافقت را بزنید.');
         btn.disabled = true; btn.textContent = 'در حال ثبت…';
         let tz = ''; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (x) { /* مهم نیست */ }
-        const payload = { p_first: first, p_last: last, p_phone: phone, p_city: city, p_test: currentTest.id, p_lang: 'fa', p_tz: tz };
+        const payload = { p_first: first, p_last: last, p_phone: phone, p_city: city, p_test: currentTest.id, p_lang: 'fa', p_tz: tz, p_result: resultLines().join(' | ').slice(0, 900), p_crisis: isCrisis() };
         leadSend(payload).then(r => {
           if (r === 'invalid') { btn.disabled = false; btn.textContent = 'دیدن نتیجه'; return fail('اطلاعات وارد‌شده پذیرفته نشد. نام، شماره و شهر را دوباره بررسی کنید.'); }
           if (r === 'down') leadQueueWrite(leadQueueRead().concat([payload]));   // اینترنت/سرور مشکل داشت: نتیجه را نشان بده و بعداً دوباره بفرست
@@ -4448,6 +4448,42 @@
       });
     }
 
+    // خلاصهٔ متنی نتیجه (برای واتساپ و برای منشی در پنل)
+    function isCrisis(){ return currentTest.crisisIndex != null && answers[currentTest.crisisIndex] > 0; }
+    function resultLines(){
+      const lines = [];
+      if (currentTest.axes){
+        const res = computeType(currentTest);
+        lines.push('تیپ شخصیتی: ' + res.code + ' — ' + res.profile.name);
+        currentTest.axes.forEach((ax, i) => {
+          const a = res.parts[i];
+          lines.push(ax.label + ': ' + a.side.label + ' (' + a.side.letter + ') ' + (a.bWins ? a.pctB : a.pctA) + '٪');
+        });
+      } else if (currentTest.scales){
+        const res = computeProfile(currentTest);
+        // Enneagram names the type ("تیپ ۳"), DISC names the letter ("D") — the
+        // same shorthand each model's own result line uses further down
+        lines.push((currentTest.wings ? 'تیپ اصلی: ' : 'سبک غالب: ')
+          + (currentTest.wings ? res.top.sc.tag : res.top.sc.key) + ' — ' + res.top.sc.label + ' (' + res.top.pct + '٪)');
+        if (currentTest.wings) lines.push('بال: ' + res.wing.sc.tag + ' — ' + res.wing.sc.label);
+        else lines.push('سبک دوم: ' + res.second.sc.key + ' — ' + res.second.sc.label + ' (' + res.second.pct + '٪)');
+        if (res.tied) lines.push('توجه: دو مورد نخست فاصله بسیار کمی دارند.');
+        res.ranked.forEach(row => { lines.push(row.sc.key + ' ' + row.sc.label + ': ' + row.pct + '٪'); });
+      } else if (currentTest.dimensions){
+        currentTest.dimensions.forEach(dim => {
+          const dTotal = computeDimTotal(currentTest, dim);
+          const dBand = findBandIn(dim.bands, dTotal);
+          lines.push(dim.label + ': ' + dTotal + ' از ' + dim.max + ' (' + dBand.label + ')');
+        });
+      } else {
+        const total = computeTotal(currentTest);
+        const band = findBand(currentTest, total);
+        lines.push('امتیاز: ' + total + ' از ' + currentTest.max);
+        lines.push('دسته‌بندی: ' + band.label);
+      }
+      return lines;
+    }
+
     function render(){
       if (!currentTest) return;
       if (qIndex === -1) content.innerHTML = introHtml(currentTest);
@@ -4478,37 +4514,8 @@
         const lines = [
           'نتیجه یک تست خودارزیابی روان‌شناسی:',
           'تست: ' + currentTest.name + ' (' + currentTest.subtitle + ')'
-        ];
-        if (currentTest.axes){
-          const res = computeType(currentTest);
-          lines.push('تیپ شخصیتی: ' + res.code + ' — ' + res.profile.name);
-          currentTest.axes.forEach((ax, i) => {
-            const a = res.parts[i];
-            lines.push(ax.label + ': ' + a.side.label + ' (' + a.side.letter + ') ' + (a.bWins ? a.pctB : a.pctA) + '٪');
-          });
-        } else if (currentTest.scales){
-          const res = computeProfile(currentTest);
-          // Enneagram names the type ("تیپ ۳"), DISC names the letter ("D") — the
-          // same shorthand each model's own result line uses further down
-          lines.push((currentTest.wings ? 'تیپ اصلی: ' : 'سبک غالب: ')
-            + (currentTest.wings ? res.top.sc.tag : res.top.sc.key) + ' — ' + res.top.sc.label + ' (' + res.top.pct + '٪)');
-          if (currentTest.wings) lines.push('بال: ' + res.wing.sc.tag + ' — ' + res.wing.sc.label);
-          else lines.push('سبک دوم: ' + res.second.sc.key + ' — ' + res.second.sc.label + ' (' + res.second.pct + '٪)');
-          if (res.tied) lines.push('توجه: دو مورد نخست فاصله بسیار کمی دارند.');
-          res.ranked.forEach(row => { lines.push(row.sc.key + ' ' + row.sc.label + ': ' + row.pct + '٪'); });
-        } else if (currentTest.dimensions){
-          currentTest.dimensions.forEach(dim => {
-            const dTotal = computeDimTotal(currentTest, dim);
-            const dBand = findBandIn(dim.bands, dTotal);
-            lines.push(dim.label + ': ' + dTotal + ' از ' + dim.max + ' (' + dBand.label + ')');
-          });
-        } else {
-          const total = computeTotal(currentTest);
-          const band = findBand(currentTest, total);
-          lines.push('امتیاز: ' + total + ' از ' + currentTest.max);
-          lines.push('دسته‌بندی: ' + band.label);
-        }
-        const crisisTriggered = currentTest.crisisIndex != null && answers[currentTest.crisisIndex] > 0;
+        ].concat(resultLines());
+        const crisisTriggered = isCrisis();
         if (crisisTriggered) lines.push('⚠️ در یکی از پاسخ‌ها به افکار آسیب به خود اشاره شده — لطفاً در اولویت با من تماس بگیرید.');
         lines.push('لطفاً برای هماهنگی وقت مشاوره با من در تماس باشید.');
         const url = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(lines.join('\n'));

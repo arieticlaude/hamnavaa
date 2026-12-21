@@ -2709,15 +2709,17 @@
     } });
     var wa = leadWa(r.phone), lt = leadLocalTime(r.tz);
     var who = [r.handled_by ? ('آخرین پیگیری: ' + nameOf(r.handled_by)) : '', r.handled_at ? ago(r.handled_at) : ''].filter(Boolean).join(' · ');
-    return h('div', { class: 'lead lead--' + r.status },
+    return h('div', { class: 'lead lead--' + r.status + (r.crisis ? ' lead--crisis' : '') },
       h('div', { class: 'lead__top' },
         h('b', { class: 'lead__name', text: r.first_name + ' ' + r.last_name }),
+        r.crisis ? h('span', { class: 'lead__crisis', title: 'در یکی از پاسخ‌ها به افکار آسیب به خود اشاره شده؛ در اولویت تماس بگیرید', text: '⚠ اولویت' }) : null,
         h('span', { class: 'lead__st lead__st--' + r.status, text: LEAD_ST[r.status] || r.status })),
       h('div', { class: 'lead__meta' },
         h('span', null, ico('phone'), ltr(r.phone)),
         h('span', { text: r.city }),
         h('span', { text: 'تست: ' + (TEST_FA[r.test_id] || r.test_id || '—') }),
         lt ? h('span', { class: 'lead__time', title: 'ساعت محلی مراجع (از منطقهٔ زمانی مرورگرش)', text: 'ساعت آنجا: ' + lt }) : null),
+      r.result ? h('p', { class: 'lead__result', text: r.result.split(' | ').join('\n') }) : null,
       h('div', { class: 'lead__when' }, stamp(r.at), ' · ' + ago(r.at)),
       h('div', { class: 'lead__acts' },
         h('a', { class: 'btn btn--small', href: 'https://wa.me/' + wa, target: '_blank', rel: 'noopener noreferrer', text: 'واتساپ' }),
@@ -2738,12 +2740,12 @@
     return rows.filter(function (r) {
       if (L.filter !== 'all' && r.status !== L.filter) return false;
       if (!q) return true;
-      return (r.first_name + r.last_name + r.phone + r.city).replace(/\s+/g, '').toLowerCase().indexOf(q) >= 0;
+      return (r.first_name + r.last_name + r.phone + r.city + (r.result || '')).replace(/\s+/g, '').toLowerCase().indexOf(q) >= 0;
     });
   }
   function leadsCsv(L) {
-    var out = [['تاریخ', 'ساعت', 'نام', 'نام خانوادگی', 'شماره', 'محل زندگی', 'تست', 'وضعیت', 'یادداشت']];
-    leadRows(L).forEach(function (r) { out.push([dayJ(r.at), timeOf(r.at), r.first_name, r.last_name, r.phone, r.city, TEST_FA[r.test_id] || r.test_id, LEAD_ST[r.status] || r.status, r.note]); });
+    var out = [['تاریخ', 'ساعت', 'نام', 'نام خانوادگی', 'شماره', 'محل زندگی', 'تست', 'نتیجه', 'اولویت', 'وضعیت', 'یادداشت']];
+    leadRows(L).forEach(function (r) { out.push([dayJ(r.at), timeOf(r.at), r.first_name, r.last_name, r.phone, r.city, TEST_FA[r.test_id] || r.test_id, r.result || '', r.crisis ? 'بله' : '', LEAD_ST[r.status] || r.status, r.note]); });
     csvDownload('hamnavaa-test-leads-' + tehranDateInput(0) + '.csv', out);
   }
   function tLeads() {

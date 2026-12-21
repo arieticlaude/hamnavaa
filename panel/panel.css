@@ -782,3 +782,8 @@ input[type=checkbox]{accent-color:var(--teal);width:18px;height:18px;vertical-al
 .lead__edit .input{resize:vertical;min-height:44px}
 .lead__del{margin-top:10px}
 @media (max-width:640px){.lead__edit{grid-template-columns:1fr}}
+
+/* مراجعان تست: خلاصهٔ نتیجه و نشانهٔ اولویت */
+.lead__result{margin:6px 0 2px;padding:8px 10px;border-radius:10px;background:rgba(0,0,0,.045);font-size:.9rem;line-height:1.7;white-space:pre-line}
+.lead--crisis{border-color:#c4493a;box-shadow:0 0 0 1px rgba(196,73,58,.35)}
+.lead__crisis{background:#c4493a;color:#fff;border-radius:999px;padding:2px 10px;font-size:.78rem;font-weight:700}
