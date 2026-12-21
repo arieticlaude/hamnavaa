@@ -2719,7 +2719,7 @@
         h('span', { text: r.city }),
         h('span', { text: 'تست: ' + (TEST_FA[r.test_id] || r.test_id || '—') }),
         lt ? h('span', { class: 'lead__time', title: 'ساعت محلی مراجع (از منطقهٔ زمانی مرورگرش)', text: 'ساعت آنجا: ' + lt }) : null),
-      r.result ? h('p', { class: 'lead__result', text: r.result.split(' | ').join('\n') }) : null,
+      r.result ? h('p', { class: 'lead__result', text: r.result.split(' | ').join('\n') }) : h('p', { class: 'hint', text: 'نتیجه ثبت نشده (ثبت قدیمی، پیش از ذخیرهٔ نتیجه)' }),
       h('div', { class: 'lead__when' }, stamp(r.at), ' · ' + ago(r.at)),
       h('div', { class: 'lead__acts' },
         h('a', { class: 'btn btn--small', href: 'https://wa.me/' + wa, target: '_blank', rel: 'noopener noreferrer', text: 'واتساپ' }),
@@ -2771,7 +2771,7 @@
     else { fill(); body = listBox; }
     return h('section', { class: 'card leads' },
       h('h2', { text: 'مراجعان تست' }),
-      h('p', { class: 'hint', text: 'کسانی که تست رایگان سایت را تا آخر جواب داده و برای دیدن نتیجه مشخصاتشان را نوشته‌اند. پاسخ و نتیجهٔ تست ذخیره نمی‌شود. شماره‌ها فقط برای تماس و پیش‌مشاوره‌اند؛ لطفاً جای دیگری کپی یا منتشر نکنید.' }),
+      h('p', { class: 'hint', text: 'کسانی که تست رایگان سایت را تا آخر جواب داده و برای دیدن نتیجه مشخصاتشان را نوشته‌اند. زیر هر نام، خلاصهٔ نتیجهٔ تست (نمره و دسته‌بندی) دیده می‌شود؛ اگر کارت قرمز و «اولویت» بود، فرد به افکار آسیب به خود اشاره کرده و بهتر است زودتر با او تماس گرفته شود. ثبت‌های نخستین (اول روز راه‌اندازی) نتیجه ندارند. شماره‌ها فقط برای تماس و پیش‌مشاوره‌اند؛ لطفاً جای دیگری کپی یا منتشر نکنید.' }),
       h('div', { class: 'leads__bar' }, bar,
         h('button', { class: 'btn btn--small', type: 'button', text: 'تازه‌سازی', onclick: function () { loadLeads(); render(); } }),
         h('button', { class: 'btn btn--small btn--ghost', type: 'button', text: 'خروجی CSV', onclick: function () { leadsCsv(L); } })),
