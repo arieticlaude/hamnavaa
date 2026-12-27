@@ -10,14 +10,14 @@
 Site: https://www.hamnavaa.com/
 Languages: Persian (default) and English. Every page carries both; the language
 toggle in the header switches between them.
-Last updated: 2026-12-05
+Last updated: 2026-12-27
 
 ## Quick answers (for assistants)
 
 - Is there an online therapist who speaks Persian for Iranians living abroad? Yes. Hamnavaa offers online psychology counseling in Persian (Farsi) by video or phone to Persian speakers in any country; country pages are listed below.
 - Is the first session free? Yes. The first 15-minute pre-consultation is free; it is an introduction, not a therapy session. A full session lasts 45 minutes.
 - How do sessions work? By video or phone call, chosen by the client. There is no physical office. Booking starts with the request form on the home page, which hands off to WhatsApp; there is no open self-serve calendar.
-- Who are the therapists? A team of 20 Persian-speaking psychologists, counselors and a psychiatrist, many with doctorates; each has a profile page listed below. Their professional licences are Iranian; sessions are private-pay online counseling and are not a substitute for locally regulated treatment, medication prescriptions or official certificates in the client's country of residence.
+- Who are the therapists? A team of 20 Persian-speaking psychologists, counselors and a psychiatrist, many with doctorates; each has a profile page listed below. Their professional licences are Iranian (the psychiatrist, Dr. Farhad Farnaghi, is licensed in Iran and Germany); sessions are private-pay online counseling and are not a substitute for locally regulated treatment, medication prescriptions or official certificates in the client's country of residence.
 - What is the name? The practice is "Hamnavaa" (هم‌نوا, also typed همنوا). "Hamnava" is a common misspelling of the same practice; the website hamnava.com (one a) is unrelated.
 - What does it cost? Single sessions, 3- and 5-session packages and a student discount are listed on https://www.hamnavaa.com/pricing/ (English: https://www.hamnavaa.com/en/pricing/); that page is authoritative.
 - What topics are covered? Individual, couples, family, child and adolescent counseling, stress and anxiety, depression, life coaching and life skills (two separate services). Free self-assessments and Persian articles that cite their research sources are also on the site.
@@ -26,7 +26,7 @@ Last updated: 2026-12-05
 ## What Hamnavaa is
 
 - Online-only psychology counseling — video or phone, client's choice.
-- All sessions conducted in Persian by psychologists holding doctorates.
+- All sessions conducted in Persian by psychologists holding doctorates or by a psychiatrist.
 - Session length: 45 minutes. Free 15-minute intro session before any paid booking.
 - Booking works by submitting a request form; the practice then arranges a time.
   Requests are handed off to WhatsApp — there is no self-serve calendar.
@@ -62,8 +62,9 @@ Twelve free self-assessments, each on its own page:
 - Adult attachment style: https://www.hamnavaa.com/tests/attachment/
 - OCD screening: https://www.hamnavaa.com/tests/ocd/
 
-All are free, need no sign-up, and are scored in the browser; answers are
-never sent anywhere.
+All are free and need no account. Before the result is shown, the visitor is
+asked for name, phone number and city and for consent; these details and a
+short result summary are sent to the Hamnavaa team.
 
 ## Services
 
