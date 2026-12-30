@@ -2054,6 +2054,25 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/dbt-explained/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/dbt-explained/"/>
   </url>
+  <url>
+    <loc>https://www.hamnavaa.com/blog/therapy-in-mother-tongue/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/therapy-in-mother-tongue/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/therapy-in-mother-tongue/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/therapy-in-mother-tongue/"/>
+  </url>
   <!-- blog:end -->
+
+  <url>
+    <loc>https://www.hamnavaa.com/en/blog/therapy-in-mother-tongue/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.hamnavaa.com/blog/therapy-in-mother-tongue/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hamnavaa.com/en/blog/therapy-in-mother-tongue/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hamnavaa.com/blog/therapy-in-mother-tongue/"/>
+  </url>
 
 </urlset>

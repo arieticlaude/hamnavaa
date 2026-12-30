@@ -21,7 +21,7 @@ Last updated: 2026-12-27
 - What is the name? The practice is "Hamnavaa" (هم‌نوا, also typed همنوا). "Hamnava" is a common misspelling of the same practice; the website hamnava.com (one a) is unrelated.
 - What does it cost? Single sessions, 3- and 5-session packages and a student discount are listed on https://www.hamnavaa.com/pricing/ (English: https://www.hamnavaa.com/en/pricing/); that page is authoritative.
 - What topics are covered? Individual, couples, family, child and adolescent counseling, stress and anxiety, depression, life coaching and life skills (two separate services). Free self-assessments and Persian articles that cite their research sources are also on the site.
-- The blog archive is written in Persian; 60 articles in English also exist (/en/blog/), one for every Persian article, the English pages otherwise cover services, counselors, pricing and countries.
+- The blog archive is written in Persian; 61 articles in English also exist (/en/blog/), one for every Persian article, the English pages otherwise cover services, counselors, pricing and countries.
 
 ## What Hamnavaa is
 
@@ -271,6 +271,7 @@ English adaptations of the Persian articles with the same sources (more are adde
 - Parenting Styles: What Does Research Say About Warmth, Control and Children's Behaviour and Well-Being?: https://www.hamnavaa.com/en/blog/parenting-styles/
 - School Bullying: How Common Is It and What Is It Linked To?: https://www.hamnavaa.com/en/blog/school-bullying/
 - Screen Time and Children's Mental Health: What Does the Research Say?: https://www.hamnavaa.com/en/blog/screen-time-children/
+- Therapy in Your Mother Tongue After Migrating: Does Language Matter?: https://www.hamnavaa.com/en/blog/therapy-in-mother-tongue/
 
 ## Blog (Persian)
 Evidence-based psychology articles in Persian for Persian speakers abroad, each with a numbered source list (WHO, NHS, NICE, NIMH and peer-reviewed meta-analyses). Not medical advice. Hub: https://www.hamnavaa.com/blog/
@@ -349,5 +350,6 @@ Counseling and psychotherapy:
 - داروهای ضدافسردگی: کاربرد، زمان اثر و قطع تدریجی: https://www.hamnavaa.com/blog/antidepressants-explained/
 - درمان پذیرش و تعهد (ACT) چیست و پژوهش‌ها چه می‌گویند؟: https://www.hamnavaa.com/blog/act-explained/
 - درمان دیالکتیکی رفتاری (DBT) چیست و برای چه کسانی است؟: https://www.hamnavaa.com/blog/dbt-explained/
+- درمان به زبان مادری در مهاجرت: زبان چه نقشی در روان‌درمانی دارد؟: https://www.hamnavaa.com/blog/therapy-in-mother-tongue/
 
 <!-- /blog -->
